@@ -1,0 +1,3846 @@
+{
+ "name": "A_coherence",
+ "written_utc": "2026-11-29T16:15:02.959871+00:00",
+ "versions": {
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "qiskit": "2.4.2",
+  "qiskit_ibm_runtime": "0.47.0",
+  "qiskit_aer": "0.17.2",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.1",
+  "qpy_format_version": 17
+ },
+ "groups": {
+  "logical": {
+   "qpy_file": "logical.qpy",
+   "qpy_sha256": "f06adc3d51ba0cfa0c090c93a3abdff3d75ab36607972fec02b1df86f8ceeeba",
+   "count": 112,
+   "qpy_roundtrip_ok": true,
+   "circuits": [
+    {
+     "index": 0,
+     "circuit_name": "A_coherence_0000",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 3,
+     "count_ops": {
+      "h": 2,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 0,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 0,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0000.qasm",
+     "qasm3_sha256": "999c924775bb7fe41ebf7a0d48d076c8573ecb6123c5bf5aca0edf11c3624e01"
+    },
+    {
+     "index": 1,
+     "circuit_name": "A_coherence_0001",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 3,
+     "count_ops": {
+      "h": 2,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 0,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 0,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0001.qasm",
+     "qasm3_sha256": "999c924775bb7fe41ebf7a0d48d076c8573ecb6123c5bf5aca0edf11c3624e01"
+    },
+    {
+     "index": 2,
+     "circuit_name": "A_coherence_0002",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "barrier": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0002.qasm",
+     "qasm3_sha256": "75a35e8015b790419e233078d66d3b08257be784ddf9b167df94a661fce1ef5e"
+    },
+    {
+     "index": 3,
+     "circuit_name": "A_coherence_0003",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "barrier": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0003.qasm",
+     "qasm3_sha256": "75a35e8015b790419e233078d66d3b08257be784ddf9b167df94a661fce1ef5e"
+    },
+    {
+     "index": 4,
+     "circuit_name": "A_coherence_0004",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0004.qasm",
+     "qasm3_sha256": "35ceb1a8a8cca3d17d15c72083ce0d4798facf40ab2a878ee5201a693cb0d1dd"
+    },
+    {
+     "index": 5,
+     "circuit_name": "A_coherence_0005",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0005.qasm",
+     "qasm3_sha256": "35ceb1a8a8cca3d17d15c72083ce0d4798facf40ab2a878ee5201a693cb0d1dd"
+    },
+    {
+     "index": 6,
+     "circuit_name": "A_coherence_0006",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0006.qasm",
+     "qasm3_sha256": "61c3779d26c828ac3d3258dbbc02c513698cd9311392bd2e5bc29ccb32952960"
+    },
+    {
+     "index": 7,
+     "circuit_name": "A_coherence_0007",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0007.qasm",
+     "qasm3_sha256": "61c3779d26c828ac3d3258dbbc02c513698cd9311392bd2e5bc29ccb32952960"
+    },
+    {
+     "index": 8,
+     "circuit_name": "A_coherence_0008",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 10,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 10,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0008.qasm",
+     "qasm3_sha256": "377dbb3ecf449a748405bdee090a51fa23fbd7715bba72972550fb303d85a7df"
+    },
+    {
+     "index": 9,
+     "circuit_name": "A_coherence_0009",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 10,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 10,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0009.qasm",
+     "qasm3_sha256": "184f11b856bd136e49182b5e5c8039ed8e8d3df626c8a1de3d5ae51f866613db"
+    },
+    {
+     "index": 10,
+     "circuit_name": "A_coherence_0010",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0010.qasm",
+     "qasm3_sha256": "a5e23874cacee12b6c109e52d61454b50ab78c96a19268e9276b12b52f01fee0"
+    },
+    {
+     "index": 11,
+     "circuit_name": "A_coherence_0011",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0011.qasm",
+     "qasm3_sha256": "04d2166ab314f2c2026e4c41876361043e89f5316a9539707cbfd6f03ae3e9a6"
+    },
+    {
+     "index": 12,
+     "circuit_name": "A_coherence_0012",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0012.qasm",
+     "qasm3_sha256": "afd9b3a1b24df1d5f2c84b98909d092240f91a045d6a08213d663c132da9c333"
+    },
+    {
+     "index": 13,
+     "circuit_name": "A_coherence_0013",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0013.qasm",
+     "qasm3_sha256": "107cde445db309f7d7f20c2b7269e5c5fd370d561a3d3e12d572e85e86b780ea"
+    },
+    {
+     "index": 14,
+     "circuit_name": "A_coherence_0014",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0014.qasm",
+     "qasm3_sha256": "a149c3a66c2a27d51b0ba36e7b8da6516a5b39ba44008a78c19aaa6365b63f07"
+    },
+    {
+     "index": 15,
+     "circuit_name": "A_coherence_0015",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0015.qasm",
+     "qasm3_sha256": "c1c3206cd41e7687c45318f668ca500a9e60667ef88216fa324872ff8ed39f67"
+    },
+    {
+     "index": 16,
+     "circuit_name": "A_coherence_0016",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 20,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 20,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0016.qasm",
+     "qasm3_sha256": "a009064fc8a0a2c3acbff2a4d88bc2478e71d744d4d8fa8a925acb56e55875e1"
+    },
+    {
+     "index": 17,
+     "circuit_name": "A_coherence_0017",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 20,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 20,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0017.qasm",
+     "qasm3_sha256": "3c0ce0e4499b995b3e388e28c090cd8fbea639b723ed96da6d8ba4a5dca919cd"
+    },
+    {
+     "index": 18,
+     "circuit_name": "A_coherence_0018",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0018.qasm",
+     "qasm3_sha256": "2e5267dfe96c1d0e1da00275f2d36f2c40a045aac41ad058587ead86610b23ab"
+    },
+    {
+     "index": 19,
+     "circuit_name": "A_coherence_0019",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0019.qasm",
+     "qasm3_sha256": "c46c0cc5d9cf8f683d21646bbdbbb312dd5d309f71c44e9e702658c102af6181"
+    },
+    {
+     "index": 20,
+     "circuit_name": "A_coherence_0020",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0020.qasm",
+     "qasm3_sha256": "4fbbdb9c5bf3b4dc71b576ef0c4a580a35c2ea4d83b221e53b2d34885a35db41"
+    },
+    {
+     "index": 21,
+     "circuit_name": "A_coherence_0021",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0021.qasm",
+     "qasm3_sha256": "30ce9db86a3eccc2d94f3e166a137d288edc51d3ddb2eca0216266fee2aaafee"
+    },
+    {
+     "index": 22,
+     "circuit_name": "A_coherence_0022",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0022.qasm",
+     "qasm3_sha256": "d8f69279998f37f89c7051f5b610595a2b04024833faed548fb03133c15d868a"
+    },
+    {
+     "index": 23,
+     "circuit_name": "A_coherence_0023",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0023.qasm",
+     "qasm3_sha256": "a09a5c53c4c58ad4ebb0c9ba7d56b3ee3c61d8a0be4fb6be08c928619737603b"
+    },
+    {
+     "index": 24,
+     "circuit_name": "A_coherence_0024",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 40,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 40,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0024.qasm",
+     "qasm3_sha256": "30b8b7a459f40c865c5e8c2ce770060ac0bb06204f2ff0296111ec7fe4236690"
+    },
+    {
+     "index": 25,
+     "circuit_name": "A_coherence_0025",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 40,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 40,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0025.qasm",
+     "qasm3_sha256": "58eb3510123ce3a48dd8c7b404cc8597f56e05ab418c865990ef69712ba9fa89"
+    },
+    {
+     "index": 26,
+     "circuit_name": "A_coherence_0026",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0026.qasm",
+     "qasm3_sha256": "f7ee2c6456095a9e241e0877fe93967c0e22ba3a54caf0d51bf2578d9b584721"
+    },
+    {
+     "index": 27,
+     "circuit_name": "A_coherence_0027",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0027.qasm",
+     "qasm3_sha256": "dcd2bf25609020967d4432a139c36efc30d053a87a8468b5660684016c422640"
+    },
+    {
+     "index": 28,
+     "circuit_name": "A_coherence_0028",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0028.qasm",
+     "qasm3_sha256": "963866a7588d6c9f885b4d48590538baa100297604fdde03709d706bb34c257f"
+    },
+    {
+     "index": 29,
+     "circuit_name": "A_coherence_0029",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0029.qasm",
+     "qasm3_sha256": "991e5d9536de95e701ec9c45336fe5a99d15f6b6867f71e3e2d8fa5728681400"
+    },
+    {
+     "index": 30,
+     "circuit_name": "A_coherence_0030",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0030.qasm",
+     "qasm3_sha256": "286c7b7a408b0df87a558e59b53f11eb3dae6339f6b12f119bdb12ba44e3b8dd"
+    },
+    {
+     "index": 31,
+     "circuit_name": "A_coherence_0031",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0031.qasm",
+     "qasm3_sha256": "ad22089115e888e3f49de40c679ead901c85fb478a93d1845fc63c07159c4f31"
+    },
+    {
+     "index": 32,
+     "circuit_name": "A_coherence_0032",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 80,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 80,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0032.qasm",
+     "qasm3_sha256": "167bef69f6d6720d11078fd4553823f9da1494cfbc8d641d22a97d7db4bfa035"
+    },
+    {
+     "index": 33,
+     "circuit_name": "A_coherence_0033",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 80,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 80,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0033.qasm",
+     "qasm3_sha256": "569a97d38037a950a78b32dffbcc274a8f258601bf79d2d8a64eca2843c88bbd"
+    },
+    {
+     "index": 34,
+     "circuit_name": "A_coherence_0034",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0034.qasm",
+     "qasm3_sha256": "df4fdf63f45242dce05fd1305a2f2692e927093ffca31dbdc237532903d56963"
+    },
+    {
+     "index": 35,
+     "circuit_name": "A_coherence_0035",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0035.qasm",
+     "qasm3_sha256": "035f5cbc9a3c8630034f8785c622154bba2bb5d7bd065b7c3a4837ab932a8f6a"
+    },
+    {
+     "index": 36,
+     "circuit_name": "A_coherence_0036",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0036.qasm",
+     "qasm3_sha256": "a162bcd55d5823d22a6e9483ffd8df44b46c8750714dd5e5295e16fac76bd6a6"
+    },
+    {
+     "index": 37,
+     "circuit_name": "A_coherence_0037",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0037.qasm",
+     "qasm3_sha256": "25a5c650984e5bd03e0da036a3c52ed0f2cd7fccb8d9f21b839c790cb69acfb8"
+    },
+    {
+     "index": 38,
+     "circuit_name": "A_coherence_0038",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0038.qasm",
+     "qasm3_sha256": "f92d5d5477022dfacfc61e96d3f427aa89652f87f341ee1f11693bd7f0b0890a"
+    },
+    {
+     "index": 39,
+     "circuit_name": "A_coherence_0039",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0039.qasm",
+     "qasm3_sha256": "0ced1317bfb8d690e22ef06059abe95f427f42d05165b77d4fa6661a413f2690"
+    },
+    {
+     "index": 40,
+     "circuit_name": "A_coherence_0040",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 140,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 140,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0040.qasm",
+     "qasm3_sha256": "9e8fa3d6a84fd8756412dd71ed13a2f153a077201891f22dff0ce1714d259db0"
+    },
+    {
+     "index": 41,
+     "circuit_name": "A_coherence_0041",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 140,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 140,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0041.qasm",
+     "qasm3_sha256": "cd1de4001d498ef15c0a837f250b26a238d61463d7c4d3701b4f22bd07a0f587"
+    },
+    {
+     "index": 42,
+     "circuit_name": "A_coherence_0042",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0042.qasm",
+     "qasm3_sha256": "59b9c9847a8044f235a4869c6f77d5e23f721ab5965c19a2f605a09905416bf2"
+    },
+    {
+     "index": 43,
+     "circuit_name": "A_coherence_0043",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0043.qasm",
+     "qasm3_sha256": "859855f8e9db2e0104c5f3848e0cc5601229af3dfd12ae97e778fe2a39aeb658"
+    },
+    {
+     "index": 44,
+     "circuit_name": "A_coherence_0044",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0044.qasm",
+     "qasm3_sha256": "badab8a566685c3b990488d8fd49c6a16dd506134dafca1d5870e369bb6db39a"
+    },
+    {
+     "index": 45,
+     "circuit_name": "A_coherence_0045",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0045.qasm",
+     "qasm3_sha256": "12c6a0497780a14a52a0f370dea320396a7bfbb74ff8462db5c77bdf7d674ffd"
+    },
+    {
+     "index": 46,
+     "circuit_name": "A_coherence_0046",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0046.qasm",
+     "qasm3_sha256": "e79d33751881f15e74877e163d2addf5d705ea8c3de9923ef0f2ff8395b7db32"
+    },
+    {
+     "index": 47,
+     "circuit_name": "A_coherence_0047",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0047.qasm",
+     "qasm3_sha256": "8648f0726c322759a1f765c37b237efd196121e5a897720e6abb76cb282d1604"
+    },
+    {
+     "index": 48,
+     "circuit_name": "A_coherence_0048",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 200,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 200,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0048.qasm",
+     "qasm3_sha256": "f28e7ea21fa3d01459c2517c2ed767219c683933c970ba76eedd76fd85d2bb0b"
+    },
+    {
+     "index": 49,
+     "circuit_name": "A_coherence_0049",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 200,
+      "rep": 0,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 200,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0049.qasm",
+     "qasm3_sha256": "efbdb65790c3d61dd862abcbd68caa6563875033c6bb24af08c502641d7d9230"
+    },
+    {
+     "index": 50,
+     "circuit_name": "A_coherence_0050",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0050.qasm",
+     "qasm3_sha256": "5a52806ebb5b3f985907949c3e10e361e4e9bb266f87bf3a32d762046d738f3c"
+    },
+    {
+     "index": 51,
+     "circuit_name": "A_coherence_0051",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0051.qasm",
+     "qasm3_sha256": "d73b2f661984f09c05cc4db1f0d9356cb9b56df71d36d69779dcf00ce17eddf7"
+    },
+    {
+     "index": 52,
+     "circuit_name": "A_coherence_0052",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0052.qasm",
+     "qasm3_sha256": "e8d8ccb5061811fbd97ceec34692187540bf6f5d0c4511da530cf27410280770"
+    },
+    {
+     "index": 53,
+     "circuit_name": "A_coherence_0053",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0053.qasm",
+     "qasm3_sha256": "ce52b1af5fa3a6d15e70150a3a5653ea7e346980a833d034a5a7dff1e8b9ceba"
+    },
+    {
+     "index": 54,
+     "circuit_name": "A_coherence_0054",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": false,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0054.qasm",
+     "qasm3_sha256": "ac2b586e3fb427b3037b09fe410599501e00e0ad7058625056e826caf937ced6"
+    },
+    {
+     "index": 55,
+     "circuit_name": "A_coherence_0055",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": true,
+      "rep": 0
+     },
+     "qasm3_file": "logical_qasm3/logical_0055.qasm",
+     "qasm3_sha256": "f7b302365d9b1a05694e20349c6ab328bf3ff132fea8097f3abd3a9033d707d6"
+    },
+    {
+     "index": 56,
+     "circuit_name": "A_coherence_0056",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 3,
+     "count_ops": {
+      "h": 2,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 0,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 0,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0056.qasm",
+     "qasm3_sha256": "999c924775bb7fe41ebf7a0d48d076c8573ecb6123c5bf5aca0edf11c3624e01"
+    },
+    {
+     "index": 57,
+     "circuit_name": "A_coherence_0057",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 3,
+     "count_ops": {
+      "h": 2,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 0,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 0,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0057.qasm",
+     "qasm3_sha256": "999c924775bb7fe41ebf7a0d48d076c8573ecb6123c5bf5aca0edf11c3624e01"
+    },
+    {
+     "index": 58,
+     "circuit_name": "A_coherence_0058",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "barrier": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0058.qasm",
+     "qasm3_sha256": "75a35e8015b790419e233078d66d3b08257be784ddf9b167df94a661fce1ef5e"
+    },
+    {
+     "index": 59,
+     "circuit_name": "A_coherence_0059",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "barrier": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0059.qasm",
+     "qasm3_sha256": "75a35e8015b790419e233078d66d3b08257be784ddf9b167df94a661fce1ef5e"
+    },
+    {
+     "index": 60,
+     "circuit_name": "A_coherence_0060",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0060.qasm",
+     "qasm3_sha256": "35ceb1a8a8cca3d17d15c72083ce0d4798facf40ab2a878ee5201a693cb0d1dd"
+    },
+    {
+     "index": 61,
+     "circuit_name": "A_coherence_0061",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0061.qasm",
+     "qasm3_sha256": "35ceb1a8a8cca3d17d15c72083ce0d4798facf40ab2a878ee5201a693cb0d1dd"
+    },
+    {
+     "index": 62,
+     "circuit_name": "A_coherence_0062",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0062.qasm",
+     "qasm3_sha256": "61c3779d26c828ac3d3258dbbc02c513698cd9311392bd2e5bc29ccb32952960"
+    },
+    {
+     "index": 63,
+     "circuit_name": "A_coherence_0063",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 0,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0063.qasm",
+     "qasm3_sha256": "61c3779d26c828ac3d3258dbbc02c513698cd9311392bd2e5bc29ccb32952960"
+    },
+    {
+     "index": 64,
+     "circuit_name": "A_coherence_0064",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 10,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 10,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0064.qasm",
+     "qasm3_sha256": "377dbb3ecf449a748405bdee090a51fa23fbd7715bba72972550fb303d85a7df"
+    },
+    {
+     "index": 65,
+     "circuit_name": "A_coherence_0065",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 10,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 10,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0065.qasm",
+     "qasm3_sha256": "184f11b856bd136e49182b5e5c8039ed8e8d3df626c8a1de3d5ae51f866613db"
+    },
+    {
+     "index": 66,
+     "circuit_name": "A_coherence_0066",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0066.qasm",
+     "qasm3_sha256": "a5e23874cacee12b6c109e52d61454b50ab78c96a19268e9276b12b52f01fee0"
+    },
+    {
+     "index": 67,
+     "circuit_name": "A_coherence_0067",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0067.qasm",
+     "qasm3_sha256": "04d2166ab314f2c2026e4c41876361043e89f5316a9539707cbfd6f03ae3e9a6"
+    },
+    {
+     "index": 68,
+     "circuit_name": "A_coherence_0068",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0068.qasm",
+     "qasm3_sha256": "afd9b3a1b24df1d5f2c84b98909d092240f91a045d6a08213d663c132da9c333"
+    },
+    {
+     "index": 69,
+     "circuit_name": "A_coherence_0069",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0069.qasm",
+     "qasm3_sha256": "107cde445db309f7d7f20c2b7269e5c5fd370d561a3d3e12d572e85e86b780ea"
+    },
+    {
+     "index": 70,
+     "circuit_name": "A_coherence_0070",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0070.qasm",
+     "qasm3_sha256": "a149c3a66c2a27d51b0ba36e7b8da6516a5b39ba44008a78c19aaa6365b63f07"
+    },
+    {
+     "index": 71,
+     "circuit_name": "A_coherence_0071",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 10,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0071.qasm",
+     "qasm3_sha256": "c1c3206cd41e7687c45318f668ca500a9e60667ef88216fa324872ff8ed39f67"
+    },
+    {
+     "index": 72,
+     "circuit_name": "A_coherence_0072",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 20,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 20,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0072.qasm",
+     "qasm3_sha256": "a009064fc8a0a2c3acbff2a4d88bc2478e71d744d4d8fa8a925acb56e55875e1"
+    },
+    {
+     "index": 73,
+     "circuit_name": "A_coherence_0073",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 20,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 20,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0073.qasm",
+     "qasm3_sha256": "3c0ce0e4499b995b3e388e28c090cd8fbea639b723ed96da6d8ba4a5dca919cd"
+    },
+    {
+     "index": 74,
+     "circuit_name": "A_coherence_0074",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0074.qasm",
+     "qasm3_sha256": "2e5267dfe96c1d0e1da00275f2d36f2c40a045aac41ad058587ead86610b23ab"
+    },
+    {
+     "index": 75,
+     "circuit_name": "A_coherence_0075",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0075.qasm",
+     "qasm3_sha256": "c46c0cc5d9cf8f683d21646bbdbbb312dd5d309f71c44e9e702658c102af6181"
+    },
+    {
+     "index": 76,
+     "circuit_name": "A_coherence_0076",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0076.qasm",
+     "qasm3_sha256": "4fbbdb9c5bf3b4dc71b576ef0c4a580a35c2ea4d83b221e53b2d34885a35db41"
+    },
+    {
+     "index": 77,
+     "circuit_name": "A_coherence_0077",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0077.qasm",
+     "qasm3_sha256": "30ce9db86a3eccc2d94f3e166a137d288edc51d3ddb2eca0216266fee2aaafee"
+    },
+    {
+     "index": 78,
+     "circuit_name": "A_coherence_0078",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0078.qasm",
+     "qasm3_sha256": "d8f69279998f37f89c7051f5b610595a2b04024833faed548fb03133c15d868a"
+    },
+    {
+     "index": 79,
+     "circuit_name": "A_coherence_0079",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 20,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0079.qasm",
+     "qasm3_sha256": "a09a5c53c4c58ad4ebb0c9ba7d56b3ee3c61d8a0be4fb6be08c928619737603b"
+    },
+    {
+     "index": 80,
+     "circuit_name": "A_coherence_0080",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 40,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 40,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0080.qasm",
+     "qasm3_sha256": "30b8b7a459f40c865c5e8c2ce770060ac0bb06204f2ff0296111ec7fe4236690"
+    },
+    {
+     "index": 81,
+     "circuit_name": "A_coherence_0081",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 40,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 40,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0081.qasm",
+     "qasm3_sha256": "58eb3510123ce3a48dd8c7b404cc8597f56e05ab418c865990ef69712ba9fa89"
+    },
+    {
+     "index": 82,
+     "circuit_name": "A_coherence_0082",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0082.qasm",
+     "qasm3_sha256": "f7ee2c6456095a9e241e0877fe93967c0e22ba3a54caf0d51bf2578d9b584721"
+    },
+    {
+     "index": 83,
+     "circuit_name": "A_coherence_0083",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0083.qasm",
+     "qasm3_sha256": "dcd2bf25609020967d4432a139c36efc30d053a87a8468b5660684016c422640"
+    },
+    {
+     "index": 84,
+     "circuit_name": "A_coherence_0084",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0084.qasm",
+     "qasm3_sha256": "963866a7588d6c9f885b4d48590538baa100297604fdde03709d706bb34c257f"
+    },
+    {
+     "index": 85,
+     "circuit_name": "A_coherence_0085",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0085.qasm",
+     "qasm3_sha256": "991e5d9536de95e701ec9c45336fe5a99d15f6b6867f71e3e2d8fa5728681400"
+    },
+    {
+     "index": 86,
+     "circuit_name": "A_coherence_0086",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0086.qasm",
+     "qasm3_sha256": "286c7b7a408b0df87a558e59b53f11eb3dae6339f6b12f119bdb12ba44e3b8dd"
+    },
+    {
+     "index": 87,
+     "circuit_name": "A_coherence_0087",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 40,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0087.qasm",
+     "qasm3_sha256": "ad22089115e888e3f49de40c679ead901c85fb478a93d1845fc63c07159c4f31"
+    },
+    {
+     "index": 88,
+     "circuit_name": "A_coherence_0088",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 80,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 80,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0088.qasm",
+     "qasm3_sha256": "167bef69f6d6720d11078fd4553823f9da1494cfbc8d641d22a97d7db4bfa035"
+    },
+    {
+     "index": 89,
+     "circuit_name": "A_coherence_0089",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 80,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 80,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0089.qasm",
+     "qasm3_sha256": "569a97d38037a950a78b32dffbcc274a8f258601bf79d2d8a64eca2843c88bbd"
+    },
+    {
+     "index": 90,
+     "circuit_name": "A_coherence_0090",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0090.qasm",
+     "qasm3_sha256": "df4fdf63f45242dce05fd1305a2f2692e927093ffca31dbdc237532903d56963"
+    },
+    {
+     "index": 91,
+     "circuit_name": "A_coherence_0091",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0091.qasm",
+     "qasm3_sha256": "035f5cbc9a3c8630034f8785c622154bba2bb5d7bd065b7c3a4837ab932a8f6a"
+    },
+    {
+     "index": 92,
+     "circuit_name": "A_coherence_0092",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0092.qasm",
+     "qasm3_sha256": "a162bcd55d5823d22a6e9483ffd8df44b46c8750714dd5e5295e16fac76bd6a6"
+    },
+    {
+     "index": 93,
+     "circuit_name": "A_coherence_0093",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0093.qasm",
+     "qasm3_sha256": "25a5c650984e5bd03e0da036a3c52ed0f2cd7fccb8d9f21b839c790cb69acfb8"
+    },
+    {
+     "index": 94,
+     "circuit_name": "A_coherence_0094",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0094.qasm",
+     "qasm3_sha256": "f92d5d5477022dfacfc61e96d3f427aa89652f87f341ee1f11693bd7f0b0890a"
+    },
+    {
+     "index": 95,
+     "circuit_name": "A_coherence_0095",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 80,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0095.qasm",
+     "qasm3_sha256": "0ced1317bfb8d690e22ef06059abe95f427f42d05165b77d4fa6661a413f2690"
+    },
+    {
+     "index": 96,
+     "circuit_name": "A_coherence_0096",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 140,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 140,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0096.qasm",
+     "qasm3_sha256": "9e8fa3d6a84fd8756412dd71ed13a2f153a077201891f22dff0ce1714d259db0"
+    },
+    {
+     "index": 97,
+     "circuit_name": "A_coherence_0097",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 140,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 140,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0097.qasm",
+     "qasm3_sha256": "cd1de4001d498ef15c0a837f250b26a238d61463d7c4d3701b4f22bd07a0f587"
+    },
+    {
+     "index": 98,
+     "circuit_name": "A_coherence_0098",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0098.qasm",
+     "qasm3_sha256": "59b9c9847a8044f235a4869c6f77d5e23f721ab5965c19a2f605a09905416bf2"
+    },
+    {
+     "index": 99,
+     "circuit_name": "A_coherence_0099",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0099.qasm",
+     "qasm3_sha256": "859855f8e9db2e0104c5f3848e0cc5601229af3dfd12ae97e778fe2a39aeb658"
+    },
+    {
+     "index": 100,
+     "circuit_name": "A_coherence_0100",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0100.qasm",
+     "qasm3_sha256": "badab8a566685c3b990488d8fd49c6a16dd506134dafca1d5870e369bb6db39a"
+    },
+    {
+     "index": 101,
+     "circuit_name": "A_coherence_0101",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0101.qasm",
+     "qasm3_sha256": "12c6a0497780a14a52a0f370dea320396a7bfbb74ff8462db5c77bdf7d674ffd"
+    },
+    {
+     "index": 102,
+     "circuit_name": "A_coherence_0102",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0102.qasm",
+     "qasm3_sha256": "e79d33751881f15e74877e163d2addf5d705ea8c3de9923ef0f2ff8395b7db32"
+    },
+    {
+     "index": 103,
+     "circuit_name": "A_coherence_0103",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 140,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0103.qasm",
+     "qasm3_sha256": "8648f0726c322759a1f765c37b237efd196121e5a897720e6abb76cb282d1604"
+    },
+    {
+     "index": 104,
+     "circuit_name": "A_coherence_0104",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "delay": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "ramsey",
+      "delay_us": 200,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "ramsey",
+      "delay_us": 200,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0104.qasm",
+     "qasm3_sha256": "f28e7ea21fa3d01459c2517c2ed767219c683933c970ba76eedd76fd85d2bb0b"
+    },
+    {
+     "index": 105,
+     "circuit_name": "A_coherence_0105",
+     "num_qubits": 1,
+     "num_clbits": 1,
+     "depth": 6,
+     "count_ops": {
+      "h": 2,
+      "delay": 2,
+      "x": 1,
+      "measure": 1
+     },
+     "metadata": {
+      "kind": "echo",
+      "delay_us": 200,
+      "rep": 1,
+      "intended_layout": [
+       127
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "echo",
+      "delay_us": 200,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0105.qasm",
+     "qasm3_sha256": "efbdb65790c3d61dd862abcbd68caa6563875033c6bb24af08c502641d7d9230"
+    },
+    {
+     "index": 106,
+     "circuit_name": "A_coherence_0106",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0106.qasm",
+     "qasm3_sha256": "5a52806ebb5b3f985907949c3e10e361e4e9bb266f87bf3a32d762046d738f3c"
+    },
+    {
+     "index": 107,
+     "circuit_name": "A_coherence_0107",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 11,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "measure": 2,
+      "h": 1,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "ZZ",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0107.qasm",
+     "qasm3_sha256": "d73b2f661984f09c05cc4db1f0d9356cb9b56df71d36d69779dcf00ce17eddf7"
+    },
+    {
+     "index": 108,
+     "circuit_name": "A_coherence_0108",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 5,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0108.qasm",
+     "qasm3_sha256": "e8d8ccb5061811fbd97ceec34692187540bf6f5d0c4511da530cf27410280770"
+    },
+    {
+     "index": 109,
+     "circuit_name": "A_coherence_0109",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 12,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "XX",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0109.qasm",
+     "qasm3_sha256": "ce52b1af5fa3a6d15e70150a3a5653ea7e346980a833d034a5a7dff1e8b9ceba"
+    },
+    {
+     "index": 110,
+     "circuit_name": "A_coherence_0110",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 6,
+     "count_ops": {
+      "h": 3,
+      "barrier": 2,
+      "delay": 2,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": false,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0110.qasm",
+     "qasm3_sha256": "ac2b586e3fb427b3037b09fe410599501e00e0ad7058625056e826caf937ced6"
+    },
+    {
+     "index": 111,
+     "circuit_name": "A_coherence_0111",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 13,
+     "count_ops": {
+      "barrier": 10,
+      "delay": 8,
+      "x": 4,
+      "y": 4,
+      "h": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cx": 1
+     },
+     "metadata": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1,
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchA"
+     },
+     "spec": {
+      "kind": "bell",
+      "delay_us": 200,
+      "basis": "YY",
+      "dd": true,
+      "rep": 1
+     },
+     "qasm3_file": "logical_qasm3/logical_0111.qasm",
+     "qasm3_sha256": "f7b302365d9b1a05694e20349c6ab328bf3ff132fea8097f3abd3a9033d707d6"
+    }
+   ]
+  },
+  "transpiled": null
+ }
+}

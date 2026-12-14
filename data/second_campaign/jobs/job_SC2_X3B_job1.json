@@ -1,0 +1,101 @@
+{
+  "job_id": "SC2_X3B_job1",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "creation_date": "2026-11-30T18:21:00.251043+05:30",
+  "timestamps": {
+    "created": "2026-11-30T12:51:00.251043Z",
+    "running": "2026-11-30T12:51:01.480488Z",
+    "finished": "2026-11-30T12:52:41.775109Z"
+  },
+  "usage_seconds_job_usage": 11,
+  "usage_metrics": {
+    "quantum_seconds": 11,
+    "seconds": 11,
+    "status": "complete"
+  },
+  "execution_spans": [
+    {
+      "start": "2026-11-30T12:52:28.992752",
+      "stop": "2026-11-30T12:52:39.502052",
+      "duration_s": 10.5093,
+      "size": 34816,
+      "pub_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "session_id": null,
+  "primitive_id": "sampler",
+  "tags": null,
+  "shots": 2048,
+  "num_pubs": 17,
+  "pub_shots": [
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "result_metadata": {
+    "version": 2
+  },
+  "metrics_raw": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.2*,qiskit_aer-0.17.2,qiskit_optimization-0.7.0",
+    "timestamps": {
+      "created": "2026-11-30T12:51:00.251043Z",
+      "finished": "2026-11-30T12:52:41.775109Z",
+      "running": "2026-11-30T12:51:01.480488Z"
+    },
+    "bss": {
+      "seconds": 11
+    },
+    "usage": {
+      "quantum_seconds": 11,
+      "seconds": 11,
+      "status": "complete"
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "qiskit": "2.4.2",
+    "qiskit_ibm_runtime": "0.47.0",
+    "qiskit_aer": "0.17.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.1",
+    "qpy_format_version": 17
+  },
+  "captured_utc": "2026-11-30T12:52:47.473189+00:00",
+  "notes": []
+}

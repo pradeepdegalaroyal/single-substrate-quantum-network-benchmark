@@ -1,0 +1,205 @@
+// ---- circuit 0 : diag_m_near_Y
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[1660dt] q[0];
+barrier q[0], q[1], q[2], q[3], q[4];
+sdg q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 1 : diag_m_far_Y
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[1660dt] q[0];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+sdg q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 2 : diag_idle_X
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[3320dt] q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 3 : diag_m_both_Y
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+sdg q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 4 : diag_m_both_echo_X
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+x q[0];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+x q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 5 : diag_m_near_X
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[1660dt] q[0];
+barrier q[0], q[1], q[2], q[3], q[4];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 6 : diag_m_far_X
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[1660dt] q[0];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 7 : diag_m_both_echo_Y
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+x q[0];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+x q[0];
+sdg q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 8 : diag_idle_Y
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+delay[3320dt] q[0];
+sdg q[0];
+h q[0];
+out[0] = measure q[0];
+
+// ---- circuit 9 : diag_m_both_X
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[4] mid;
+bit[1] out;
+qubit[5] q;
+h q[0];
+h q[1];
+h q[2];
+h q[3];
+h q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[0] = measure q[1];
+mid[1] = measure q[2];
+barrier q[0], q[1], q[2], q[3], q[4];
+mid[2] = measure q[3];
+mid[3] = measure q[4];
+barrier q[0], q[1], q[2], q[3], q[4];
+h q[0];
+out[0] = measure q[0];
+

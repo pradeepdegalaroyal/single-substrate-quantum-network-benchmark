@@ -1,0 +1,113 @@
+{
+ "files": [
+  "KEY_job1.json",
+  "KEY_job2.json"
+ ],
+ "seed": 20261130,
+ "eps_sec": 1e-10,
+ "eps_cor": 1e-15,
+ "results": [
+  {
+   "circuit": "KEY_bbm92",
+   "N": 2,
+   "jobs": [
+    "SC2_KEY_job1",
+    "SC2_KEY_job2"
+   ],
+   "n_raw_key": 38027,
+   "k_test": 3759,
+   "Q_X": 0.02314445331205108,
+   "Q_AB_before": [
+    0.022142162147947512
+   ],
+   "t_verify_bits": 50,
+   "passes": [
+    6
+   ],
+   "verified": [
+    true
+   ],
+   "leak_EC_bits": 7172,
+   "leak_per_bit": 0.18860283482788545,
+   "f_equiv": 1.230246740589262,
+   "residual_errors_after_EC": [
+    0
+   ],
+   "ell": 12121,
+   "final_keys_identical": true,
+   "final_key_sha256": "62656b87a0e9aa131246ba886203ce92e97aa874c6bdefc4197b39585c6f13bc",
+   "final_key_bias": 0.5037538156917746
+  },
+  {
+   "circuit": "KEY_cka3",
+   "N": 3,
+   "jobs": [
+    "SC2_KEY_job1",
+    "SC2_KEY_job2"
+   ],
+   "n_raw_key": 52630,
+   "k_test": 12906,
+   "Q_X": 0.056872772353943904,
+   "Q_AB_before": [
+    0.024567737032110962,
+    0.03990119703591108
+   ],
+   "t_verify_bits": 51,
+   "passes": [
+    8
+   ],
+   "verified": [
+    true,
+    true
+   ],
+   "leak_EC_bits": 19962,
+   "leak_per_bit": 0.3792893786813604,
+   "f_equiv": 1.5683549069132268,
+   "residual_errors_after_EC": [
+    0,
+    0
+   ],
+   "ell": 7072,
+   "final_keys_identical": true,
+   "final_key_sha256": "128a06c8e42c931cc2064cd8db82670204b2c19a47738d3c20db11001189da5a",
+   "final_key_bias": 0.5005656108597285
+  },
+  {
+   "circuit": "KEY_cka4",
+   "N": 4,
+   "jobs": [
+    "SC2_KEY_job1",
+    "SC2_KEY_job2"
+   ],
+   "n_raw_key": 53516,
+   "k_test": 12020,
+   "Q_X": 0.05682196339434276,
+   "Q_AB_before": [
+    0.024123626578967036,
+    0.03219597877270349,
+    0.03927797294267135
+   ],
+   "t_verify_bits": 52,
+   "passes": [
+    7
+   ],
+   "verified": [
+    true,
+    true,
+    true
+   ],
+   "leak_EC_bits": 22743,
+   "leak_per_bit": 0.424975708199417,
+   "f_equiv": 1.7783503331125088,
+   "residual_errors_after_EC": [
+    0,
+    0,
+    0
+   ],
+   "ell": 4538,
+   "final_keys_identical": true,
+   "final_key_sha256": "e03bbcf3df6bd5a10f2523ec8b0d0698cb512b2f0213ced4689d0c69f66c753f",
+   "final_key_bias": 0.5044072278536801
+  }
+ ]
+}

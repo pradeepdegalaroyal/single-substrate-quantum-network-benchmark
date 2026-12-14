@@ -1,0 +1,101 @@
+{
+  "job_id": "SC2_X3B_job3",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "creation_date": "2026-11-30T18:26:09.267822+05:30",
+  "timestamps": {
+    "created": "2026-11-30T12:56:09.267822Z",
+    "running": "2026-11-30T12:56:10.898765Z",
+    "finished": "2026-11-30T12:56:52.336102Z"
+  },
+  "usage_seconds_job_usage": 11,
+  "usage_metrics": {
+    "quantum_seconds": 11,
+    "seconds": 11,
+    "status": "complete"
+  },
+  "execution_spans": [
+    {
+      "start": "2026-11-30T12:56:40.074325",
+      "stop": "2026-11-30T12:56:50.248646",
+      "duration_s": 10.174321,
+      "size": 34816,
+      "pub_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "session_id": null,
+  "primitive_id": "sampler",
+  "tags": null,
+  "shots": 2048,
+  "num_pubs": 17,
+  "pub_shots": [
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "result_metadata": {
+    "version": 2
+  },
+  "metrics_raw": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.2*,qiskit_aer-0.17.2,qiskit_optimization-0.7.0",
+    "timestamps": {
+      "created": "2026-11-30T12:56:09.267822Z",
+      "finished": "2026-11-30T12:56:52.336102Z",
+      "running": "2026-11-30T12:56:10.898765Z"
+    },
+    "bss": {
+      "seconds": 11
+    },
+    "usage": {
+      "quantum_seconds": 11,
+      "seconds": 11,
+      "status": "complete"
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "qiskit": "2.4.2",
+    "qiskit_ibm_runtime": "0.47.0",
+    "qiskit_aer": "0.17.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.1",
+    "qpy_format_version": 17
+  },
+  "captured_utc": "2026-11-30T12:56:59.169546+00:00",
+  "notes": []
+}

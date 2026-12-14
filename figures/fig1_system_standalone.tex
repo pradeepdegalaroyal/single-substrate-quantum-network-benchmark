@@ -1,0 +1,392 @@
+% =====================================================================
+% Figure 1: system architecture
+% Left : envisioned distributed quantum network
+% Right: the single-QPU emulation that was executed on ibm_fez
+% Bottom: legend
+% Drawn at 1:1 scale on a 7.0 in text width; labels are 7 to 8 pt.
+% =====================================================================
+\documentclass[tikz,border=1pt,10pt]{standalone}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usetikzlibrary{shapes,arrows.meta,positioning,fit,backgrounds,calc,decorations.pathmorphing,fadings,shadows.blur}
+
+% text sizes: 7 to 8 pt in the printed figure
+\renewcommand{\tiny}{\fontsize{7}{8.6}\selectfont}
+\renewcommand{\scriptsize}{\fontsize{7.5}{9.2}\selectfont}
+\renewcommand{\footnotesize}{\fontsize{8}{9.8}\selectfont}
+\renewcommand{\small}{\fontsize{8}{9.8}\selectfont}
+\renewcommand{\normalsize}{\fontsize{9}{11}\selectfont}
+
+% --- Color palette ---
+\definecolor{skyTop}{RGB}{235, 243, 255}
+\definecolor{skyMid}{RGB}{245, 249, 255}
+\definecolor{groundC}{RGB}{228, 235, 245}
+\definecolor{groundLine}{RGB}{175, 188, 205}
+
+\definecolor{metalDark}{RGB}{51, 65, 85}
+\definecolor{metalMed}{RGB}{100, 116, 139}
+\definecolor{metalLight}{RGB}{203, 213, 225}
+
+\definecolor{solarBlue}{RGB}{30, 64, 175}
+\definecolor{goldFoil}{RGB}{217, 119, 6}
+\definecolor{goldPad}{RGB}{229, 175, 45}
+
+\definecolor{optBeam}{RGB}{219, 39, 119}       % magenta: free-space optical link
+\definecolor{swapIndigo}{RGB}{99, 102, 241}    % indigo: entanglement swapping
+\definecolor{rfAmber}{RGB}{217, 119, 6}        % amber: classical radio
+\definecolor{qcorePurple}{RGB}{124, 58, 237}   % purple: quantum core and fiber
+
+\definecolor{chipCarrier}{RGB}{30, 36, 48}
+\definecolor{chipDie}{RGB}{15, 23, 42}
+\definecolor{qdim}{RGB}{71, 85, 105}
+\definecolor{chainAcyan}{RGB}{6, 182, 212}     % chain A (teleportation, Bell pair, BBM92, memory)
+\definecolor{chainBgreen}{RGB}{16, 185, 129}   % chain B (GHZ, conference key)
+
+\definecolor{cardBorder}{RGB}{203, 213, 225}
+\definecolor{darkText}{RGB}{15, 23, 42}
+\definecolor{mutedText}{RGB}{100, 116, 139}
+
+% --- Pictograms ---
+\tikzset{
+  satPic/.pic={
+    \fill[goldFoil!85!black, rounded corners=1.5pt] (-0.32,-0.22) rectangle (0.32,0.22);
+    \draw[goldFoil!50!black, line width=0.5pt, rounded corners=1.5pt] (-0.32,-0.22) rectangle (0.32,0.22);
+    \draw[goldFoil!40!white, line width=0.3pt] (-0.30,-0.10) -- (0.30,-0.10);
+    \draw[goldFoil!40!white, line width=0.3pt] (-0.30,0.10) -- (0.30,0.10);
+    \fill[metalDark] (-0.09,-0.22) rectangle (0.09,-0.32);
+    \fill[optBeam!80!metalDark] (0,-0.34) ellipse (0.13 and 0.05);
+    \draw[metalDark!70!black, line width=0.4pt] (0,-0.34) ellipse (0.13 and 0.05);
+    \draw[metalMed, line width=0.5pt] (-0.20,0.22) -- (-0.20,0.34);
+    \fill[metalMed] (-0.20,0.34) circle (0.035);
+    \draw[metalMed, line width=0.5pt] (0.20,0.22) -- (0.20,0.34);
+    \fill[metalMed] (0.20,0.34) circle (0.035);
+    \foreach \side in {-1, 1}{
+      \draw[metalDark, line width=1.1pt] (\side*0.32, 0) -- (\side*0.42, 0);
+      \fill[solarBlue!90!black, rounded corners=1pt] (\side*0.42, -0.26) rectangle (\side*1.12, 0.26);
+      \draw[metalDark, line width=0.5pt, rounded corners=1pt] (\side*0.42, -0.26) rectangle (\side*1.12, 0.26);
+      \foreach \k in {0.58, 0.76, 0.94}{
+        \draw[white, opacity=0.65, line width=0.35pt] (\side*\k, -0.25) -- (\side*\k, 0.25);
+      }
+      \draw[white, opacity=0.45, line width=0.35pt] (\side*0.43, 0) -- (\side*1.11, 0);
+    }
+  },
+  qbsStation/.pic={
+    \fill[groundLine!70] (-0.55, 0) rectangle (0.55, 0.08);
+    \draw[groundLine!50!black, line width=0.4pt] (-0.55, 0) rectangle (0.55, 0.08);
+    \fill[metalLight!90, rounded corners=1pt] (-0.26, 0.08) rectangle (0.26, 0.30);
+    \draw[metalMed, line width=0.5pt, rounded corners=1pt] (-0.26, 0.08) rectangle (0.26, 0.30);
+    \draw[metalDark, line width=0.8pt] (-0.20, 0.30) -- (-0.07, 1.05);
+    \draw[metalDark, line width=0.8pt] ( 0.20, 0.30) -- ( 0.07, 1.05);
+    \foreach \yh in {0.45, 0.65, 0.85}{
+      \pgfmathsetmacro{\w}{0.20 - ((\yh-0.30)/0.75)*0.13}
+      \draw[metalMed, line width=0.45pt] (-\w, \yh) -- (\w, \yh);
+      \draw[metalMed!70, line width=0.35pt] (-\w, \yh-0.15) -- (\w, \yh);
+    }
+    \begin{scope}[shift={(0, 1.14)}]
+      \fill[white] (-0.28, 0) arc (180:360:0.28 and 0.16) -- cycle;
+      \draw[metalDark, line width=0.8pt] (-0.28, 0) arc (180:360:0.28 and 0.16) -- cycle;
+      \draw[metalDark, line width=0.7pt] (0, 0) -- (0, 0.15);
+      \fill[optBeam] (0, 0.15) circle (0.045);
+      \draw[optBeam!50!black, line width=0.3pt] (0, 0.15) circle (0.045);
+    \end{scope}
+  },
+  cbsStation/.pic={
+    \fill[groundLine!70] (-0.45, 0) rectangle (0.45, 0.08);
+    \draw[metalDark, line width=0.9pt] (-0.15, 0.08) -- (-0.04, 1.15);
+    \draw[metalDark, line width=0.9pt] ( 0.15, 0.08) -- ( 0.04, 1.15);
+    \foreach \yh in {0.30, 0.55, 0.80, 1.00}{
+      \pgfmathsetmacro{\w}{0.15 - ((\yh-0.08)/1.07)*0.11}
+      \draw[metalMed, line width=0.45pt] (-\w, \yh) -- (\w, \yh);
+    }
+    \fill[white] (-0.14, 1.15) rectangle (-0.08, 1.35);
+    \draw[metalDark, line width=0.5pt] (-0.14, 1.15) rectangle (-0.08, 1.35);
+    \fill[white] ( 0.08, 1.15) rectangle ( 0.14, 1.35);
+    \draw[metalDark, line width=0.5pt] ( 0.08, 1.15) rectangle ( 0.14, 1.35);
+    \draw[metalDark, line width=0.8pt] (0, 1.15) -- (0, 1.45);
+  },
+  queHandset/.pic={
+    \fill[white, rounded corners=2.5pt, blur shadow={shadow blur steps=3, shadow opacity=15}]
+          (-0.14, -0.24) rectangle (0.14, 0.24);
+    \draw[metalDark, line width=0.6pt, rounded corners=2.5pt]
+          (-0.14, -0.24) rectangle (0.14, 0.24);
+    \fill[chainAcyan!20!chipDie, rounded corners=1.2pt] (-0.11, -0.16) rectangle (0.11, 0.17);
+    \fill[chainAcyan] (0, 0.02) circle (0.035);
+    \fill[optBeam!85] (-0.05, 0.21) rectangle (0.05, 0.24);
+  },
+  cueHandset/.pic={
+    \fill[white, rounded corners=2.5pt, blur shadow={shadow blur steps=3, shadow opacity=15}]
+          (-0.14, -0.24) rectangle (0.14, 0.24);
+    \draw[metalDark, line width=0.6pt, rounded corners=2.5pt]
+          (-0.14, -0.24) rectangle (0.14, 0.24);
+    \fill[rfAmber!15!chipDie, rounded corners=1.2pt] (-0.11, -0.16) rectangle (0.11, 0.17);
+    \fill[rfAmber] (0, 0.02) circle (0.035);
+  },
+  coreCloud/.pic={
+    \fill[white]
+          (0, 0.10) circle (0.34)
+          (-0.35, -0.05) circle (0.24)
+          (0.35, -0.05) circle (0.25)
+          (-0.40, -0.28) rectangle (0.40, 0.05);
+    \draw[qcorePurple!75, line width=0.9pt]
+          (-0.40, -0.28) arc (270:160:0.24)
+          arc (160:20:0.34)
+          arc (20:-90:0.25) -- cycle;
+    \fill[qcorePurple!15, rounded corners=0.8pt] (-0.18, -0.20) rectangle (0.18, 0.05);
+    \draw[qcorePurple!80, line width=0.4pt, rounded corners=0.8pt] (-0.18, -0.20) rectangle (0.18, 0.05);
+    \foreach \yr in {-0.14, -0.07, 0.00}{
+      \draw[qcorePurple!70, line width=0.35pt] (-0.14, \yr) -- (0.14, \yr);
+      \fill[chainAcyan] (-0.11, \yr) circle (0.018);
+    }
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[scale=1.0]
+
+% =====================================================================
+% LEFT PANEL: ENVISIONED DISTRIBUTED ARCHITECTURE
+% =====================================================================
+\begin{scope}
+  % container and ground band
+  \fill[skyTop, rounded corners=8pt] (-0.65, 1.10) rectangle (9.50, 8.45);
+  \fill[skyMid, rounded corners=8pt] (-0.65, 1.10) rectangle (9.50, 4.80);
+  \fill[groundC, rounded corners=8pt] (-0.65, 1.10) rectangle (9.50, 2.35);
+  \draw[groundLine, line width=0.8pt] (-0.65, 2.35) -- (9.50, 2.35);
+  \draw[metalMed!40, rounded corners=8pt, line width=0.9pt] (-0.65, 1.10) rectangle (9.50, 8.45);
+
+  \node[font=\bfseries\sffamily\normalsize, text=darkText, anchor=west] at (-0.45, 7.95)
+        {ENVISIONED DISTRIBUTED 1Q ARCHITECTURE};
+
+  % satellite
+  \pic at (2.00, 6.70) {satPic};
+  \node[font=\footnotesize\bfseries\sffamily, text=darkText, anchor=west] at (3.30, 6.82) {Satellite QBS};
+  \node[font=\tiny\sffamily, text=mutedText, anchor=west] at (3.30, 6.52) {Spaceborne source};
+
+  % free-space optical downlink cone
+  \fill[optBeam, opacity=0.10] (1.93, 6.32) -- (1.25, 3.45) -- (2.75, 3.45) -- (2.07, 6.32) -- cycle;
+  \draw[optBeam!80, dashed, line width=0.6pt] (1.93, 6.32) -- (1.25, 3.45);
+  \draw[optBeam!80, dashed, line width=0.6pt] (2.07, 6.32) -- (2.75, 3.45);
+  \node[draw=optBeam!70, fill=white, rounded corners=2pt, inner sep=1.6pt, align=center,
+        font=\tiny\bfseries\sffamily, text=optBeam] at (0.42, 5.00) {Optical downlink\\(FSO)};
+
+  % quantum core
+  \pic at (7.80, 7.00) {coreCloud};
+  \node[font=\footnotesize\bfseries\sffamily, text=qcorePurple!90!black] at (7.80, 6.22) {Quantum core};
+  \node[font=\tiny\sffamily, text=mutedText] at (7.80, 5.96) {Routing and storage};
+  \node[draw=qcorePurple!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=qcorePurple!90!black] at (7.80, 5.58) {P9 Storage Window};
+
+  % fiber trunk from QBS 2 to the core
+  \draw[qcorePurple, line width=1.1pt, dash pattern=on 4pt off 2pt, rounded corners=3pt]
+        (5.95, 3.95) -- (5.95, 6.85) -- (7.15, 6.85);
+  \node[font=\tiny\bfseries\sffamily, text=qcorePurple, anchor=west] at (6.05, 5.10)
+        {Optical fiber trunk};
+
+  % ground stations
+  \pic at (2.00, 2.35) {qbsStation};
+  \node[font=\small\bfseries\sffamily, text=darkText] at (2.00, 2.02) {QBS\textsubscript{1}};
+  \node[font=\tiny\sffamily, text=mutedText] at (2.00, 1.80) {Optical ground station};
+
+  \pic at (5.50, 2.35) {qbsStation};
+  \node[font=\small\bfseries\sffamily, text=darkText] at (5.50, 2.02) {QBS\textsubscript{2}};
+  \node[font=\tiny\sffamily, text=mutedText] at (5.50, 1.80) {Optical ground station};
+
+  \pic at (8.65, 2.35) {cbsStation};
+  \node[font=\small\bfseries\sffamily, text=rfAmber!90!black] at (8.65, 2.02) {CBS};
+  \node[font=\tiny\sffamily, text=mutedText] at (8.65, 1.80) {Classical 5G/6G};
+
+  % handsets
+  \pic at (0.45, 3.00) {queHandset};
+  \node[font=\scriptsize\bfseries\sffamily, text=darkText] at (0.45, 2.62) {QUE\textsubscript{1}};
+  \pic at (3.20, 3.00) {queHandset};
+  \node[font=\scriptsize\bfseries\sffamily, text=darkText] at (3.20, 2.62) {QUE\textsubscript{2}};
+  \pic at (4.35, 3.00) {queHandset};
+  \node[font=\scriptsize\bfseries\sffamily, text=darkText] at (4.35, 2.62) {QUE\textsubscript{3}};
+  \pic at (6.75, 3.00) {queHandset};
+  \node[font=\scriptsize\bfseries\sffamily, text=darkText] at (6.75, 2.62) {QUE\textsubscript{4}};
+  \pic at (9.25, 3.00) {cueHandset};
+  \node[font=\scriptsize\bfseries\sffamily, text=rfAmber!90!black] at (9.25, 2.50) {CUE};
+
+  % optical links, station to handset
+  \foreach \sx/\sy/\tx/\ty in {1.75/3.45/0.55/3.22, 2.25/3.45/3.05/3.22,
+                                5.25/3.45/4.50/3.22, 5.75/3.45/6.60/3.22}{
+    \draw[optBeam, line width=1.0pt, dash pattern=on 3pt off 2pt, -{Stealth[length=4pt,width=3pt]}]
+          (\sx, \sy) -- (\tx, \ty);
+  }
+
+  % classical radio link
+  \draw[rfAmber, line width=1.0pt, -{Stealth[length=4pt,width=3pt]}]
+        (8.90, 3.50) -- (9.12, 3.22);
+  \foreach \r in {0.18, 0.30, 0.42}{
+    \draw[rfAmber!80, line width=0.6pt] (8.65, 3.52) ++(35:\r) arc (35:145:\r);
+  }
+
+  % entanglement swapping between the two ground stations
+  \draw[swapIndigo, line width=1.4pt, dash pattern=on 2.5pt off 2pt]
+        (2.45, 3.45) .. controls (3.75, 4.85) .. (5.05, 3.45);
+  \node[draw=swapIndigo!80!black, fill=white, rounded corners=2.5pt, inner sep=1.8pt,
+        font=\tiny\bfseries\sffamily, text=swapIndigo!90!black] at (3.75, 4.62)
+        {P3 Entanglement swapping};
+
+  % primitive tags
+  \node[draw=optBeam!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=optBeam!90!black] at (3.60, 5.40)
+        {P2 Bell pair ($|\Phi^+\rangle$)};
+  \node[draw=chainAcyan!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (0.90, 3.92)
+        {P1 Teleportation};
+  \node[draw=chainAcyan!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (3.20, 3.92)
+        {P4 BBM92 QKD};
+  \node[draw=chainBgreen!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (5.75, 4.10)
+        {P5 GHZ$_N$ broadcast};
+  \node[draw=chainBgreen!80!black, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (5.75, 3.72)
+        {P8 CKA};
+  \node[draw=metalDark!70, fill=white, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (2.00, 1.40)
+        {P6/P7 Memory (bare, XY-4 DD)};
+\end{scope}
+
+
+% =====================================================================
+% RIGHT PANEL: WHAT ACTUALLY RAN
+% =====================================================================
+\begin{scope}[shift={(10.55, 0)}]
+  \fill[white, rounded corners=8pt] (0, 1.10) rectangle (6.65, 8.45);
+  \draw[chainBgreen!60!teal, rounded corners=8pt, line width=1.0pt] (0, 1.10) rectangle (6.65, 8.45);
+
+  \node[font=\bfseries\sffamily\normalsize, text=darkText, anchor=west] at (0.20, 8.12)
+        {WHAT ACTUALLY RAN};
+  \node[font=\scriptsize\sffamily, text=chainBgreen!60!black, anchor=west] at (0.20, 7.74)
+        {Real execution on one packaged QPU (\texttt{ibm\_fez})};
+
+  % processor package
+  \fill[chipCarrier, rounded corners=4pt, blur shadow={shadow blur steps=4, shadow opacity=25}]
+        (0.40, 3.55) rectangle (6.25, 7.20);
+  \draw[metalDark!80, rounded corners=4pt, line width=0.8pt] (0.40, 3.55) rectangle (6.25, 7.20);
+  \foreach \i in {0,...,12}{
+    \fill[goldPad] (0.65 + \i*0.42, 7.20) rectangle (0.85 + \i*0.42, 7.40);
+    \fill[goldPad] (0.65 + \i*0.42, 3.35) rectangle (0.85 + \i*0.42, 3.55);
+  }
+  \foreach \j in {0,...,7}{
+    \fill[goldPad] (0.20, 3.80 + \j*0.41) rectangle (0.40, 4.00 + \j*0.41);
+    \fill[goldPad] (6.25, 3.80 + \j*0.41) rectangle (6.45, 4.00 + \j*0.41);
+  }
+  \fill[chipDie, rounded corners=2pt] (0.55, 3.75) rectangle (6.10, 7.00);
+  \draw[metalDark, line width=0.5pt, rounded corners=2pt] (0.55, 3.75) rectangle (6.10, 7.00);
+
+  \node[font=\small\bfseries\ttfamily, text=white] at (3.32, 6.76) {ibm\_fez};
+  \node[font=\tiny\sffamily, text=goldPad] at (3.32, 6.50) {IBM Heron r2 $\cdot$ 156 qubits $\cdot$ heavy-hex lattice};
+
+  % unused qubits
+  \foreach \i in {0,...,8}{
+    \fill[qdim!35] (1.10 + \i*0.55, 5.08) circle (0.055);
+  }
+
+  % chain A: qubits 127, 137, 147
+  \node[font=\tiny\bfseries\sffamily, text=chainAcyan, align=center] at (3.32, 6.20)
+        {Chain A (teleportation and memory)};
+  \node[font=\tiny\sffamily, text=chainAcyan!90!black, align=center] at (3.32, 5.99)
+        {P1 Teleport $\cdot$ P2 Bell $\cdot$ P4 BBM92 $\cdot$ P6/P7 DD};
+  \draw[chainAcyan, line width=2.4pt] (1.75, 5.42) -- (3.55, 5.42);
+  \foreach \i/\q in {0/127, 1/137, 2/147}{
+    \coordinate (a\i) at (1.75 + \i*0.90, 5.42);
+    \node[circle, draw=chainAcyan, fill=chipDie, line width=1.3pt,
+          minimum size=0.50cm, inner sep=0pt, font=\scriptsize\bfseries\sffamily, text=white]
+          at (a\i) {\q};
+  }
+  \node[font=\tiny\sffamily, text=chainAcyan!80] at (2.20, 5.67) {CZ};
+  \node[font=\tiny\sffamily, text=chainAcyan!80] at (3.10, 5.67) {CZ};
+
+  % chain B: qubits 21, 22, 23, 16, 3, 4, 5, 6
+  \draw[chainBgreen, line width=2.2pt]
+        (1.15, 4.80) -- (5.35, 4.80);
+  \foreach \i/\q in {0/21, 1/22, 2/23, 3/16, 4/3, 5/4, 6/5, 7/6}{
+    \coordinate (b\i) at (1.15 + \i*0.60, 4.80);
+    \node[circle, draw=chainBgreen, fill=chipDie, line width=1.2pt,
+          minimum size=0.44cm, inner sep=0pt, font=\tiny\bfseries\sffamily, text=white]
+          at (b\i) {\q};
+  }
+  \node[font=\tiny\bfseries\sffamily, text=chainBgreen, align=center] at (3.32, 4.42)
+        {Chain B (multipartite quorums)};
+  \node[font=\tiny\sffamily, text=chainBgreen!90!black, align=center] at (3.32, 4.20)
+        {P3 Swap (21--16) $\cdot$ P5 GHZ $\cdot$ P8 CKA};
+  \node[font=\tiny\sffamily, text=chainBgreen!90!black, align=center] at (3.32, 3.98)
+        {P9 Storage Window};
+
+  % emulation model (architecture only)
+  \node[draw=darkText!25, fill=groundC!60, rounded corners=4pt, line width=0.6pt,
+        inner sep=4pt, align=left, font=\scriptsize\sffamily, text=darkText,
+        text width=5.6cm]
+        at (3.325, 2.40) {
+    \textbf{Single-substrate emulation model}\\[2pt]
+    \textbf{Layout:} fixed qubit chains, one QPU\\
+    \textbf{Control:} deferred and feed-forward\\
+    \textbf{Basis choice:} random per shot\\
+    \textbf{Chained test:} P3 then P1\\
+    \textbf{Calibration:} one snapshot per run\\
+    \textbf{Interface:} common clock, no loss
+  };
+\end{scope}
+
+% =====================================================================
+% CENTRAL MAPPING ARROW
+% =====================================================================
+\begin{scope}[shift={(10.02, 4.90)}]
+  \draw[-{Stealth[length=5.5pt,width=4.5pt]}, line width=2.0pt, chainBgreen!80!darkText]
+        (-0.28, 0) -- (0.28, 0);
+  \node[draw=chainBgreen!70!black, fill=white, rounded corners=3.5pt, line width=0.7pt,
+        inner sep=1.5pt, align=center, font=\tiny\bfseries\sffamily, text=chainBgreen!80!black]
+        at (0, 0.85) {Emulated\\on chip};
+  \node[font=\tiny\sffamily, text=mutedText, align=center] at (0, -0.70)
+        {Common\\clock};
+\end{scope}
+
+% =====================================================================
+% LEGEND
+% =====================================================================
+\begin{scope}[shift={(0, -0.05)}]
+  \draw[cardBorder, rounded corners=6pt, line width=0.8pt, fill=white]
+        (-0.65, -0.95) rectangle (17.20, 0.95);
+
+  \node[font=\scriptsize\bfseries\sffamily, text=metalDark, anchor=west] at (-0.45, 0.68)
+        {\textsc{Legend} \quad\textbar\quad Architecture elements and their emulation on the QPU};
+
+  \pic[scale=0.33] at (-0.05, 0.12) {satPic};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (0.45, 0.12) {Satellite QBS};
+  \draw[optBeam, line width=1.1pt, dash pattern=on 3pt off 2pt, -{Stealth[length=3.5pt]}]
+        (-0.35, -0.45) -- (0.25, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (0.35, -0.45) {Optical quantum channel};
+
+  \pic[scale=0.25] at (3.50, -0.08) {qbsStation};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (3.85, 0.12) {Base station (QBS/CBS)};
+  \draw[swapIndigo, line width=1.3pt, dash pattern=on 2.5pt off 2pt] (3.30, -0.45) -- (4.00, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (4.10, -0.45) {Entanglement swapping};
+
+  \pic[scale=0.60] at (7.15, 0.12) {queHandset};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (7.40, 0.12) {Handset (QUE/CUE)};
+  \draw[rfAmber, line width=1.0pt, -{Stealth[length=3.5pt]}] (6.90, -0.45) -- (7.55, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (7.65, -0.45) {Classical RF channel};
+
+  \pic[scale=0.40] at (10.65, 0.14) {coreCloud};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (11.00, 0.12) {Quantum core};
+  \draw[chainAcyan, line width=2.4pt] (10.45, -0.45) -- (11.10, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (11.20, -0.45) {Coupler (native CZ)};
+
+  \node[circle, draw=chainAcyan, fill=chipDie, line width=1.0pt,
+        minimum size=0.34cm, inner sep=0pt, font=\tiny\bfseries\sffamily, text=white]
+        at (14.05, 0.12) {A};
+  \node[circle, draw=chainBgreen, fill=chipDie, line width=1.0pt,
+        minimum size=0.34cm, inner sep=0pt, font=\tiny\bfseries\sffamily, text=white]
+        at (14.48, 0.12) {B};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (14.78, 0.12) {QPU qubits (A/B)};
+  \node[draw=chainBgreen!80!black, fill=chainBgreen!15, rounded corners=2pt, inner sep=1.6pt,
+        font=\tiny\bfseries\sffamily, text=darkText] at (14.25, -0.45) {P1--P9};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (14.78, -0.45) {Primitives};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

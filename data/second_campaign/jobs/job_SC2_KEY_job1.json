@@ -1,0 +1,73 @@
+{
+  "job_id": "SC2_KEY_job1",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "creation_date": "2026-11-30T16:14:51.486416+05:30",
+  "timestamps": {
+    "created": "2026-11-30T10:44:51.486416Z",
+    "running": "2026-11-30T11:27:42.708831Z",
+    "finished": "2026-11-30T11:30:47.204253Z"
+  },
+  "usage_seconds_job_usage": 28,
+  "usage_metrics": {
+    "quantum_seconds": 28,
+    "seconds": 28,
+    "status": "complete"
+  },
+  "execution_spans": [
+    {
+      "start": "2026-11-30T11:30:15.789908",
+      "stop": "2026-11-30T11:30:42.517105",
+      "duration_s": 26.727197,
+      "size": 98304,
+      "pub_idxs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "session_id": null,
+  "primitive_id": "sampler",
+  "tags": null,
+  "shots": 32768,
+  "num_pubs": 3,
+  "pub_shots": [
+    32768,
+    32768,
+    32768
+  ],
+  "result_metadata": {
+    "version": 2
+  },
+  "metrics_raw": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.2*,qiskit_aer-0.17.2,qiskit_optimization-0.7.0",
+    "timestamps": {
+      "created": "2026-11-30T10:44:51.486416Z",
+      "finished": "2026-11-30T11:30:47.204253Z",
+      "running": "2026-11-30T11:27:42.708831Z"
+    },
+    "bss": {
+      "seconds": 28
+    },
+    "usage": {
+      "quantum_seconds": 28,
+      "seconds": 28,
+      "status": "complete"
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "qiskit": "2.4.2",
+    "qiskit_ibm_runtime": "0.47.0",
+    "qiskit_aer": "0.17.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.1",
+    "qpy_format_version": 17
+  },
+  "captured_utc": "2026-11-30T11:30:53.270320+00:00",
+  "notes": []
+}

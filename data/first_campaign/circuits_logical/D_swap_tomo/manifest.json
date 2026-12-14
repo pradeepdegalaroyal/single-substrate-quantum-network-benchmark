@@ -1,0 +1,1790 @@
+{
+ "name": "D_swap_tomo",
+ "written_utc": "2026-11-29T16:15:04.632288+00:00",
+ "versions": {
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "qiskit": "2.4.2",
+  "qiskit_ibm_runtime": "0.47.0",
+  "qiskit_aer": "0.17.2",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.1",
+  "qpy_format_version": 17
+ },
+ "groups": {
+  "logical": {
+   "qpy_file": "logical.qpy",
+   "qpy_sha256": "7bb797f2acecfb0a73c6534766b3dbeee280c312c0a9884c8a47c4ec110e0b93",
+   "count": 39,
+   "qpy_roundtrip_ok": true,
+   "circuits": [
+    {
+     "index": 0,
+     "circuit_name": "D_swap_tomo_0000",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0000.qasm",
+     "qasm3_sha256": "ff5b5d073c748cf19b55e8a37252e04b3410798a2af799162c0c730cef0c335d"
+    },
+    {
+     "index": 1,
+     "circuit_name": "D_swap_tomo_0001",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0001.qasm",
+     "qasm3_sha256": "97cd91d24e2133b7c316b107e9d2991e1d4d7913b8c7fce906967f20387b92eb"
+    },
+    {
+     "index": 2,
+     "circuit_name": "D_swap_tomo_0002",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0002.qasm",
+     "qasm3_sha256": "4e8ac16305868b58b0882ba917e5358a8e7f51ec1fc074068f5950308e242b51"
+    },
+    {
+     "index": 3,
+     "circuit_name": "D_swap_tomo_0003",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0003.qasm",
+     "qasm3_sha256": "3c49f483509154ec8fb86a0bbf264ddd538a93f741cc15644274e17f083dec5d"
+    },
+    {
+     "index": 4,
+     "circuit_name": "D_swap_tomo_0004",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0004.qasm",
+     "qasm3_sha256": "c3e430dfc88c41e57c32dafe61c64153a34238e9dc758f8df7f52bff4e4b45d5"
+    },
+    {
+     "index": 5,
+     "circuit_name": "D_swap_tomo_0005",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0005.qasm",
+     "qasm3_sha256": "e25054c1df1e52e2bd2cb43d674c379ca5585ace3b9bd449ddd25622e868d892"
+    },
+    {
+     "index": 6,
+     "circuit_name": "D_swap_tomo_0006",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0006.qasm",
+     "qasm3_sha256": "87050a5a8347a3b3a9b27da96c61a416815cb812d2ffd23a36ba5df45051206b"
+    },
+    {
+     "index": 7,
+     "circuit_name": "D_swap_tomo_0007",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0007.qasm",
+     "qasm3_sha256": "a60e4d6de3d02601d8199a1087d710a1022e48909f7a934285a154b01a62fac3"
+    },
+    {
+     "index": 8,
+     "circuit_name": "D_swap_tomo_0008",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 7,
+     "count_ops": {
+      "cx": 4,
+      "h": 3,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0008.qasm",
+     "qasm3_sha256": "04e8015df3aa6340cd0a60f2d6a1c7895a6da9115feda17a6c7bae5d759f7d3a"
+    },
+    {
+     "index": 9,
+     "circuit_name": "D_swap_tomo_0009",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "measure": 2,
+      "h": 1,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0009.qasm",
+     "qasm3_sha256": "fb30cadc69ca90d4c041d52b8a1090e9d3032dace2d1bd9d2515e9be732261f5"
+    },
+    {
+     "index": 10,
+     "circuit_name": "D_swap_tomo_0010",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0010.qasm",
+     "qasm3_sha256": "1b79f47eb35f1ed7cea2d406a166d8c05274c9afc5d1fdbf8f2a336409d16143"
+    },
+    {
+     "index": 11,
+     "circuit_name": "D_swap_tomo_0011",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0011.qasm",
+     "qasm3_sha256": "82f09b22c4c87b7023667c208c77ee6470e8276c81c28131dda26d1e5a07c465"
+    },
+    {
+     "index": 12,
+     "circuit_name": "D_swap_tomo_0012",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 0,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0012.qasm",
+     "qasm3_sha256": "5008968c109bec0b950ad31dbac2bb360baef3ec872dea5ffb868ce62b33e9df"
+    },
+    {
+     "index": 13,
+     "circuit_name": "D_swap_tomo_0013",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0013.qasm",
+     "qasm3_sha256": "ff5b5d073c748cf19b55e8a37252e04b3410798a2af799162c0c730cef0c335d"
+    },
+    {
+     "index": 14,
+     "circuit_name": "D_swap_tomo_0014",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0014.qasm",
+     "qasm3_sha256": "97cd91d24e2133b7c316b107e9d2991e1d4d7913b8c7fce906967f20387b92eb"
+    },
+    {
+     "index": 15,
+     "circuit_name": "D_swap_tomo_0015",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0015.qasm",
+     "qasm3_sha256": "4e8ac16305868b58b0882ba917e5358a8e7f51ec1fc074068f5950308e242b51"
+    },
+    {
+     "index": 16,
+     "circuit_name": "D_swap_tomo_0016",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0016.qasm",
+     "qasm3_sha256": "3c49f483509154ec8fb86a0bbf264ddd538a93f741cc15644274e17f083dec5d"
+    },
+    {
+     "index": 17,
+     "circuit_name": "D_swap_tomo_0017",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0017.qasm",
+     "qasm3_sha256": "c3e430dfc88c41e57c32dafe61c64153a34238e9dc758f8df7f52bff4e4b45d5"
+    },
+    {
+     "index": 18,
+     "circuit_name": "D_swap_tomo_0018",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0018.qasm",
+     "qasm3_sha256": "e25054c1df1e52e2bd2cb43d674c379ca5585ace3b9bd449ddd25622e868d892"
+    },
+    {
+     "index": 19,
+     "circuit_name": "D_swap_tomo_0019",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0019.qasm",
+     "qasm3_sha256": "87050a5a8347a3b3a9b27da96c61a416815cb812d2ffd23a36ba5df45051206b"
+    },
+    {
+     "index": 20,
+     "circuit_name": "D_swap_tomo_0020",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0020.qasm",
+     "qasm3_sha256": "a60e4d6de3d02601d8199a1087d710a1022e48909f7a934285a154b01a62fac3"
+    },
+    {
+     "index": 21,
+     "circuit_name": "D_swap_tomo_0021",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 7,
+     "count_ops": {
+      "cx": 4,
+      "h": 3,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0021.qasm",
+     "qasm3_sha256": "04e8015df3aa6340cd0a60f2d6a1c7895a6da9115feda17a6c7bae5d759f7d3a"
+    },
+    {
+     "index": 22,
+     "circuit_name": "D_swap_tomo_0022",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "measure": 2,
+      "h": 1,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0022.qasm",
+     "qasm3_sha256": "fb30cadc69ca90d4c041d52b8a1090e9d3032dace2d1bd9d2515e9be732261f5"
+    },
+    {
+     "index": 23,
+     "circuit_name": "D_swap_tomo_0023",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0023.qasm",
+     "qasm3_sha256": "1b79f47eb35f1ed7cea2d406a166d8c05274c9afc5d1fdbf8f2a336409d16143"
+    },
+    {
+     "index": 24,
+     "circuit_name": "D_swap_tomo_0024",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0024.qasm",
+     "qasm3_sha256": "82f09b22c4c87b7023667c208c77ee6470e8276c81c28131dda26d1e5a07c465"
+    },
+    {
+     "index": 25,
+     "circuit_name": "D_swap_tomo_0025",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 1,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0025.qasm",
+     "qasm3_sha256": "5008968c109bec0b950ad31dbac2bb360baef3ec872dea5ffb868ce62b33e9df"
+    },
+    {
+     "index": 26,
+     "circuit_name": "D_swap_tomo_0026",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0026.qasm",
+     "qasm3_sha256": "ff5b5d073c748cf19b55e8a37252e04b3410798a2af799162c0c730cef0c335d"
+    },
+    {
+     "index": 27,
+     "circuit_name": "D_swap_tomo_0027",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0027.qasm",
+     "qasm3_sha256": "97cd91d24e2133b7c316b107e9d2991e1d4d7913b8c7fce906967f20387b92eb"
+    },
+    {
+     "index": 28,
+     "circuit_name": "D_swap_tomo_0028",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0028.qasm",
+     "qasm3_sha256": "4e8ac16305868b58b0882ba917e5358a8e7f51ec1fc074068f5950308e242b51"
+    },
+    {
+     "index": 29,
+     "circuit_name": "D_swap_tomo_0029",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0029.qasm",
+     "qasm3_sha256": "3c49f483509154ec8fb86a0bbf264ddd538a93f741cc15644274e17f083dec5d"
+    },
+    {
+     "index": 30,
+     "circuit_name": "D_swap_tomo_0030",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 5,
+      "cx": 4,
+      "barrier": 3,
+      "sdg": 2,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0030.qasm",
+     "qasm3_sha256": "c3e430dfc88c41e57c32dafe61c64153a34238e9dc758f8df7f52bff4e4b45d5"
+    },
+    {
+     "index": 31,
+     "circuit_name": "D_swap_tomo_0031",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Y",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0031.qasm",
+     "qasm3_sha256": "e25054c1df1e52e2bd2cb43d674c379ca5585ace3b9bd449ddd25622e868d892"
+    },
+    {
+     "index": 32,
+     "circuit_name": "D_swap_tomo_0032",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 8,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0032.qasm",
+     "qasm3_sha256": "87050a5a8347a3b3a9b27da96c61a416815cb812d2ffd23a36ba5df45051206b"
+    },
+    {
+     "index": 33,
+     "circuit_name": "D_swap_tomo_0033",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 9,
+     "count_ops": {
+      "h": 4,
+      "cx": 4,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1,
+      "sdg": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Y",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0033.qasm",
+     "qasm3_sha256": "a60e4d6de3d02601d8199a1087d710a1022e48909f7a934285a154b01a62fac3"
+    },
+    {
+     "index": 34,
+     "circuit_name": "D_swap_tomo_0034",
+     "num_qubits": 4,
+     "num_clbits": 2,
+     "depth": 7,
+     "count_ops": {
+      "cx": 4,
+      "h": 3,
+      "barrier": 3,
+      "measure": 2,
+      "cz": 1
+     },
+     "metadata": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "swap_tomo",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0034.qasm",
+     "qasm3_sha256": "04e8015df3aa6340cd0a60f2d6a1c7895a6da9115feda17a6c7bae5d759f7d3a"
+    },
+    {
+     "index": 35,
+     "circuit_name": "D_swap_tomo_0035",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 3,
+     "count_ops": {
+      "measure": 2,
+      "h": 1,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0035.qasm",
+     "qasm3_sha256": "fb30cadc69ca90d4c041d52b8a1090e9d3032dace2d1bd9d2515e9be732261f5"
+    },
+    {
+     "index": 36,
+     "circuit_name": "D_swap_tomo_0036",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "Z",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0036.qasm",
+     "qasm3_sha256": "1b79f47eb35f1ed7cea2d406a166d8c05274c9afc5d1fdbf8f2a336409d16143"
+    },
+    {
+     "index": 37,
+     "circuit_name": "D_swap_tomo_0037",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 2,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "Z",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0037.qasm",
+     "qasm3_sha256": "82f09b22c4c87b7023667c208c77ee6470e8276c81c28131dda26d1e5a07c465"
+    },
+    {
+     "index": 38,
+     "circuit_name": "D_swap_tomo_0038",
+     "num_qubits": 2,
+     "num_clbits": 2,
+     "depth": 4,
+     "count_ops": {
+      "h": 3,
+      "measure": 2,
+      "cx": 1,
+      "barrier": 1
+     },
+     "metadata": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ],
+      "intended_layout": [
+       127,
+       137
+      ],
+      "job_id": "FC1_batchD"
+     },
+     "spec": {
+      "kind": "bbm92",
+      "b0": "X",
+      "b1": "X",
+      "rep": 2,
+      "layout": [
+       127,
+       137
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0038.qasm",
+     "qasm3_sha256": "5008968c109bec0b950ad31dbac2bb360baef3ec872dea5ffb868ce62b33e9df"
+    }
+   ]
+  },
+  "transpiled": null
+ }
+}

@@ -1,0 +1,1949 @@
+// ---- circuit 0 : bell_bare_16128_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[16224dt] q[0];
+delay[16224dt] q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 1 : ramsey_X_60032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[60032dt] q[0];
+rz(3.771921803606049) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 2 : bell_xy4_59904_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 3 : bell_xy4_28160_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 4 : ramsey_Y_40000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[40000dt] q[0];
+rz(4*pi/5) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 5 : ramsey_Y_60032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[60032dt] q[0];
+rz(3.771921803606049) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 6 : bell_bare_0_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 7 : bell_bare_7936_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[8032dt] q[0];
+delay[8032dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 8 : bell_xy4_59904_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 9 : bell_xy4_44032_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 10 : echo_9984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[4992dt] q[0];
+x q[0];
+delay[4992dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 11 : echo_39936
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[19968dt] q[0];
+x q[0];
+delay[19968dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 12 : ramsey_X_40000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[40000dt] q[0];
+rz(4*pi/5) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 13 : ramsey_X_49984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[49984dt] q[0];
+rz(3.1405873439406444) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 14 : ramsey_X_110016
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[110016dt] q[0];
+rz(6.912509147546694) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 15 : ramsey_Y_12032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[12032dt] q[0];
+rz(0.7559928561598479) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 16 : bell_bare_28160_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[28256dt] q[0];
+delay[28256dt] q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 17 : bell_xy4_7936_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 18 : bell_bare_7936_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[8032dt] q[0];
+delay[8032dt] q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 19 : bell_xy4_16128_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 20 : echo_120064
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[60032dt] q[0];
+x q[0];
+delay[60032dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 21 : echo_400000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[200000dt] q[0];
+x q[0];
+delay[200000dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 22 : echo_0
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 23 : bell_xy4_16128_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 24 : bell_bare_59904_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[60000dt] q[0];
+delay[60000dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 25 : bell_xy4_16128_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 26 : bell_bare_16128_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[16224dt] q[0];
+delay[16224dt] q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 27 : ramsey_Y_32000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[32000dt] q[0];
+rz(2.0106192982974678) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 28 : ramsey_X_140032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[140032dt] q[0];
+rz(8.798470049349719) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 29 : bell_bare_59904_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[60000dt] q[0];
+delay[60000dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 30 : ramsey_X_8000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[8000dt] q[0];
+rz(0.5026548245743669) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 31 : bell_bare_59904_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[60000dt] q[0];
+delay[60000dt] q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 32 : bell_bare_44032_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[44128dt] q[0];
+delay[44128dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 33 : ramsey_X_17984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[17984dt] q[0];
+rz(1.1299680456431769) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 34 : bell_bare_0_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 35 : bell_bare_0_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 36 : bell_bare_0_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 37 : bell_xy4_28160_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 38 : bell_xy4_7936_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 39 : bell_xy4_44032_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 40 : ramsey_X_75008
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[75008dt] q[0];
+rz(4.712891635209264) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 41 : echo_89984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[44992dt] q[0];
+x q[0];
+delay[44992dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 42 : echo_19968
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[9984dt] q[0];
+x q[0];
+delay[9984dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 43 : bell_xy4_7936_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 44 : bell_xy4_16128_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 45 : ramsey_Y_49984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[49984dt] q[0];
+rz(3.1405873439406444) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 46 : bell_bare_16128_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[16224dt] q[0];
+delay[16224dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 47 : bell_bare_28160_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[28256dt] q[0];
+delay[28256dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 48 : bell_xy4_44032_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 49 : bell_bare_16128_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[16224dt] q[0];
+delay[16224dt] q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 50 : bell_bare_16128_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[16224dt] q[0];
+delay[16224dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 51 : ramsey_Y_110016
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[110016dt] q[0];
+rz(6.912509147546694) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 52 : ramsey_X_179968
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[179968dt] q[0];
+rz(11.307722933624959) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 53 : ramsey_X_32000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[32000dt] q[0];
+rz(2.0106192982974678) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 54 : echo_320000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[160000dt] q[0];
+x q[0];
+delay[160000dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 55 : bell_xy4_7936_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 56 : bell_xy4_28160_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 57 : bell_bare_44032_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[44128dt] q[0];
+delay[44128dt] q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 58 : echo_60032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[30016dt] q[0];
+x q[0];
+delay[30016dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 59 : ramsey_Y_240000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[240000dt] q[0];
+rz(15.079644737231007) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 60 : bell_bare_44032_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[44128dt] q[0];
+delay[44128dt] q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 61 : bell_bare_28160_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[28256dt] q[0];
+delay[28256dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 62 : ramsey_Y_24000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[24000dt] q[0];
+rz(1.5079644737231008) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 63 : ramsey_Y_75008
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[75008dt] q[0];
+rz(4.712891635209264) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 64 : echo_160000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[80000dt] q[0];
+x q[0];
+delay[80000dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 65 : bell_bare_44032_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[44128dt] q[0];
+delay[44128dt] q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 66 : bell_bare_59904_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[60000dt] q[0];
+delay[60000dt] q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 67 : bell_xy4_28160_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 68 : ramsey_X_3968
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[3968dt] q[0];
+rz(0.249316792988886) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 69 : ramsey_Y_17984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[17984dt] q[0];
+rz(1.1299680456431769) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 70 : bell_xy4_59904_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 71 : ramsey_Y_179968
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[179968dt] q[0];
+rz(11.307722933624959) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 72 : bell_bare_7936_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[8032dt] q[0];
+delay[8032dt] q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 73 : echo_249984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[124992dt] q[0];
+x q[0];
+delay[124992dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 74 : bell_bare_7936_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[8032dt] q[0];
+delay[8032dt] q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 75 : ramsey_X_12032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[12032dt] q[0];
+rz(0.7559928561598479) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 76 : bell_xy4_44032_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 77 : ramsey_Y_140032
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[140032dt] q[0];
+rz(8.798470049349719) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 78 : bell_xy4_28160_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[7040dt] q[0];
+delay[7040dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 79 : bell_xy4_7936_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[1984dt] q[0];
+delay[1984dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 80 : ramsey_X_240000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[240000dt] q[0];
+rz(15.079644737231007) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 81 : bell_bare_0_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 82 : bell_bare_28160_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[28256dt] q[0];
+delay[28256dt] q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 83 : bell_bare_28160_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[28256dt] q[0];
+delay[28256dt] q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 84 : bell_bare_7936_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[8032dt] q[0];
+delay[8032dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 85 : bell_xy4_16128_ZZ
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[4032dt] q[0];
+delay[4032dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 86 : echo_199936
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[99968dt] q[0];
+x q[0];
+delay[99968dt] q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 87 : bell_xy4_59904_YX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 88 : ramsey_Y_0
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+rz(0) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 89 : bell_bare_44032_YY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[44128dt] q[0];
+delay[44128dt] q[1];
+barrier q[0], q[1];
+sdg q[0];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 90 : ramsey_Y_8000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[8000dt] q[0];
+rz(0.5026548245743669) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 91 : bell_xy4_44032_XX
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[11008dt] q[0];
+delay[11008dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 92 : ramsey_X_89984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[89984dt] q[0];
+rz(5.653861466812479) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 93 : ramsey_X_24000
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[24000dt] q[0];
+rz(1.5079644737231008) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 94 : ramsey_X_0
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+rz(0) q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 95 : bell_xy4_59904_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+x q[0];
+x q[1];
+barrier q[0], q[1];
+delay[14976dt] q[0];
+delay[14976dt] q[1];
+barrier q[0], q[1];
+y q[0];
+y q[1];
+barrier q[0], q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 96 : bell_bare_59904_XY
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[2] c;
+qubit[2] q;
+h q[0];
+cx q[0], q[1];
+barrier q[0], q[1];
+delay[60000dt] q[0];
+delay[60000dt] q[1];
+barrier q[0], q[1];
+h q[0];
+sdg q[1];
+h q[1];
+c[0] = measure q[0];
+c[1] = measure q[1];
+
+// ---- circuit 97 : ramsey_Y_89984
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[89984dt] q[0];
+rz(5.653861466812479) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+
+// ---- circuit 98 : ramsey_Y_3968
+OPENQASM 3.0;
+include "stdgates.inc";
+bit[1] c;
+qubit[1] q;
+h q[0];
+delay[3968dt] q[0];
+rz(0.249316792988886) q[0];
+sdg q[0];
+h q[0];
+c[0] = measure q[0];
+

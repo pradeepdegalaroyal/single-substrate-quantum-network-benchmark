@@ -1,0 +1,6202 @@
+{
+ "name": "B_t5_dense",
+ "written_utc": "2026-11-29T16:15:03.437738+00:00",
+ "versions": {
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "qiskit": "2.4.2",
+  "qiskit_ibm_runtime": "0.47.0",
+  "qiskit_aer": "0.17.2",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.1",
+  "qpy_format_version": 17
+ },
+ "groups": {
+  "logical": {
+   "qpy_file": "logical.qpy",
+   "qpy_sha256": "8b9fcf6141c9942715768cdc87327016c2cc1dfc4b29620ef8d525061c462abd",
+   "count": 128,
+   "qpy_roundtrip_ok": true,
+   "circuits": [
+    {
+     "index": 0,
+     "circuit_name": "B_t5_dense_0000",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 4,
+     "count_ops": {
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0000.qasm",
+     "qasm3_sha256": "5c7199cef4442b5a08d9c8fb9aef96123c302914c144eda806a78af9af19bfb3"
+    },
+    {
+     "index": 1,
+     "circuit_name": "B_t5_dense_0001",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 4,
+     "count_ops": {
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0001.qasm",
+     "qasm3_sha256": "5c7199cef4442b5a08d9c8fb9aef96123c302914c144eda806a78af9af19bfb3"
+    },
+    {
+     "index": 2,
+     "circuit_name": "B_t5_dense_0002",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "h": 4,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0002.qasm",
+     "qasm3_sha256": "851377cafe787d1bb504aea16dc8dccf9e10e1044bd50b7c9f7428977924a002"
+    },
+    {
+     "index": 3,
+     "circuit_name": "B_t5_dense_0003",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "h": 4,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0003.qasm",
+     "qasm3_sha256": "851377cafe787d1bb504aea16dc8dccf9e10e1044bd50b7c9f7428977924a002"
+    },
+    {
+     "index": 4,
+     "circuit_name": "B_t5_dense_0004",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0004.qasm",
+     "qasm3_sha256": "f151d3568c79334385379a465145afaf2ec53d29ee2b7b2e838ab2a2ea0a84e2"
+    },
+    {
+     "index": 5,
+     "circuit_name": "B_t5_dense_0005",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0005.qasm",
+     "qasm3_sha256": "9806fe8b966ba7adc1aeb6b497a0ec38ad992bd4a99a57ac9b895afb71003183"
+    },
+    {
+     "index": 6,
+     "circuit_name": "B_t5_dense_0006",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0006.qasm",
+     "qasm3_sha256": "477ee3fe2bf1c1669c58bfc60c08c7e626a795ac50d62bbedcf6c3469ca752a4"
+    },
+    {
+     "index": 7,
+     "circuit_name": "B_t5_dense_0007",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0007.qasm",
+     "qasm3_sha256": "d9b66e773dfe14a16316a4ea7d10212a63fff4eb94fc650f6b8c4d4bdf497b37"
+    },
+    {
+     "index": 8,
+     "circuit_name": "B_t5_dense_0008",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0008.qasm",
+     "qasm3_sha256": "1eebed7ed13da83eedb33ffb5a0309217d91fe4ef7090b7888d6e00ae1501ffa"
+    },
+    {
+     "index": 9,
+     "circuit_name": "B_t5_dense_0009",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0009.qasm",
+     "qasm3_sha256": "1d9ab8cad1bb27c3840ed08eb45f250f95eb272850cb9d169e979cbe8c766747"
+    },
+    {
+     "index": 10,
+     "circuit_name": "B_t5_dense_0010",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0010.qasm",
+     "qasm3_sha256": "fe62c6163ebb337074142ee93d5450261ccb7b6d2d45c6722ce0bc1795811808"
+    },
+    {
+     "index": 11,
+     "circuit_name": "B_t5_dense_0011",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0011.qasm",
+     "qasm3_sha256": "5f8034e1cc6b3b50d93d4b3ea7c5f4630295182ff00546ed681a23c4817a4da4"
+    },
+    {
+     "index": 12,
+     "circuit_name": "B_t5_dense_0012",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0012.qasm",
+     "qasm3_sha256": "b15e441f2c79a385ad028acf7e76e78d60174695a9129228ce5ef42c296c980b"
+    },
+    {
+     "index": 13,
+     "circuit_name": "B_t5_dense_0013",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0013.qasm",
+     "qasm3_sha256": "25182a45b75af7d2c38cbe18a34a3efb171647b824df3d0039f328185a9def73"
+    },
+    {
+     "index": 14,
+     "circuit_name": "B_t5_dense_0014",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0014.qasm",
+     "qasm3_sha256": "86d7f75e126c481880ac888f21053b8c59277f8da03c40502832174083c1f32a"
+    },
+    {
+     "index": 15,
+     "circuit_name": "B_t5_dense_0015",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0015.qasm",
+     "qasm3_sha256": "43d17886bd603e7b26afd625c7323dd9b63209af225d66c561d95f8015f6cbc2"
+    },
+    {
+     "index": 16,
+     "circuit_name": "B_t5_dense_0016",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0016.qasm",
+     "qasm3_sha256": "bcd42971e3762d453cd36635f78d607e5045c27b43129f5938f0085da1a82bf9"
+    },
+    {
+     "index": 17,
+     "circuit_name": "B_t5_dense_0017",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0017.qasm",
+     "qasm3_sha256": "3938b43a7fe5f1fb250beddff36607aa9e6fa36107a6ce67ce66d3ba96d836ae"
+    },
+    {
+     "index": 18,
+     "circuit_name": "B_t5_dense_0018",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0018.qasm",
+     "qasm3_sha256": "e6724eb960b48702ca2dc1a82c1e4f7da672797e2324add088c5ae324fdca5f1"
+    },
+    {
+     "index": 19,
+     "circuit_name": "B_t5_dense_0019",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0019.qasm",
+     "qasm3_sha256": "da4497828929368c1e5e48de0718a272ced5568da3044bcdd52b6f4900182253"
+    },
+    {
+     "index": 20,
+     "circuit_name": "B_t5_dense_0020",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0020.qasm",
+     "qasm3_sha256": "46a7ccaf60079cd5499e24819ff1f7143e543400b39629bfaa58a9acfe8d651b"
+    },
+    {
+     "index": 21,
+     "circuit_name": "B_t5_dense_0021",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0021.qasm",
+     "qasm3_sha256": "2cea3c8240b27181f68f05b4d9ee3995ed7724925f64cace4dd8a7d0e9c1b27c"
+    },
+    {
+     "index": 22,
+     "circuit_name": "B_t5_dense_0022",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0022.qasm",
+     "qasm3_sha256": "1063029d82858b0dc1fcfe7951b717c2fb6584844c0fa78dcaf4c5ad772416f2"
+    },
+    {
+     "index": 23,
+     "circuit_name": "B_t5_dense_0023",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0023.qasm",
+     "qasm3_sha256": "759f9a881a41d7dee5fa110505a969daba327831481a24f6898e3f7dbe066e58"
+    },
+    {
+     "index": 24,
+     "circuit_name": "B_t5_dense_0024",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0024.qasm",
+     "qasm3_sha256": "fd5d951dbc605d29308c5a09d1e699a1e29b32e3ceffe19f0bfaabbb2b935366"
+    },
+    {
+     "index": 25,
+     "circuit_name": "B_t5_dense_0025",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0025.qasm",
+     "qasm3_sha256": "ed5be8d758f1a3f30cc7cd3966bdca205f4424f0bc8c6d4e8c5907b290fb8de6"
+    },
+    {
+     "index": 26,
+     "circuit_name": "B_t5_dense_0026",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0026.qasm",
+     "qasm3_sha256": "55cfb08ef2d9c045cb6f84176c1cd64f7119a673f96aebca077d381ecf109247"
+    },
+    {
+     "index": 27,
+     "circuit_name": "B_t5_dense_0027",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0027.qasm",
+     "qasm3_sha256": "ebbed475df6d82042b2f65772163a3f586f703c99c59b123a1e72812ff4b9601"
+    },
+    {
+     "index": 28,
+     "circuit_name": "B_t5_dense_0028",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0028.qasm",
+     "qasm3_sha256": "476662dfaff2bb43bc3a888ce93d700ab095d027e23628142935d8ee0e3cfd1f"
+    },
+    {
+     "index": 29,
+     "circuit_name": "B_t5_dense_0029",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0029.qasm",
+     "qasm3_sha256": "4568b07a4dd1142d14401464d40f53f28f98a4a6ecb4a47a1ca31ffdba984f3d"
+    },
+    {
+     "index": 30,
+     "circuit_name": "B_t5_dense_0030",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0030.qasm",
+     "qasm3_sha256": "fe49ee954f433e07449c6fadcfb6d2ecb2d1b8d748de419f9794fe45f2a4dce6"
+    },
+    {
+     "index": 31,
+     "circuit_name": "B_t5_dense_0031",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0031.qasm",
+     "qasm3_sha256": "3af944201c28031820fbb7b3e0acd6616df9cf26c6585f2731874321e935a1c8"
+    },
+    {
+     "index": 32,
+     "circuit_name": "B_t5_dense_0032",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 5,
+     "count_ops": {
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0032.qasm",
+     "qasm3_sha256": "a73945f719db017097bb51df55ae496e2e7800e80c95bdd7197f3cede325a39d"
+    },
+    {
+     "index": 33,
+     "circuit_name": "B_t5_dense_0033",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 5,
+     "count_ops": {
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0033.qasm",
+     "qasm3_sha256": "a73945f719db017097bb51df55ae496e2e7800e80c95bdd7197f3cede325a39d"
+    },
+    {
+     "index": 34,
+     "circuit_name": "B_t5_dense_0034",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "h": 5,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0034.qasm",
+     "qasm3_sha256": "538d987d3673ebb6ed7cd46e56d2f9043f7a814bb3ccca3c4a60c035a12efeca"
+    },
+    {
+     "index": 35,
+     "circuit_name": "B_t5_dense_0035",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "h": 5,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0035.qasm",
+     "qasm3_sha256": "538d987d3673ebb6ed7cd46e56d2f9043f7a814bb3ccca3c4a60c035a12efeca"
+    },
+    {
+     "index": 36,
+     "circuit_name": "B_t5_dense_0036",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0036.qasm",
+     "qasm3_sha256": "8159b67da289cac1034c4215ae34163c733fce4928b2e73f1f8c4146e4b1eed0"
+    },
+    {
+     "index": 37,
+     "circuit_name": "B_t5_dense_0037",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0037.qasm",
+     "qasm3_sha256": "c42b64c10beb5b82b75d070bd5f906a14104880be4dba74defe458c832c0c687"
+    },
+    {
+     "index": 38,
+     "circuit_name": "B_t5_dense_0038",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0038.qasm",
+     "qasm3_sha256": "bc97824d09322d4684700da73446828117200c255b3779b2b6a0b21c2246881c"
+    },
+    {
+     "index": 39,
+     "circuit_name": "B_t5_dense_0039",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0039.qasm",
+     "qasm3_sha256": "2cd50cedc29313bded9530b773d804fd2f13951895edcfe95331fbf2e3dacad0"
+    },
+    {
+     "index": 40,
+     "circuit_name": "B_t5_dense_0040",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0040.qasm",
+     "qasm3_sha256": "e79e92f994fa82d0be8e31cac21cc01cf5d2059c751e32cb54a6075ba0352fd0"
+    },
+    {
+     "index": 41,
+     "circuit_name": "B_t5_dense_0041",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0041.qasm",
+     "qasm3_sha256": "62ad600114f9792192f9ee535a9e3ae961862d465d7f2c7fe0d8943098760c50"
+    },
+    {
+     "index": 42,
+     "circuit_name": "B_t5_dense_0042",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0042.qasm",
+     "qasm3_sha256": "b66dba236074cf4018fc6d905777609d6b399c5b22c8e2fa39c6be2e049e4db7"
+    },
+    {
+     "index": 43,
+     "circuit_name": "B_t5_dense_0043",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0043.qasm",
+     "qasm3_sha256": "f480184c9e81694450ce125d52808aa768f6286bc8618e25a4e07a5ab0d5c4a1"
+    },
+    {
+     "index": 44,
+     "circuit_name": "B_t5_dense_0044",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0044.qasm",
+     "qasm3_sha256": "7fc8b0c0470b12d3f3803939056f17d6b005eeb9d9a578e76ad2c2b1526cf326"
+    },
+    {
+     "index": 45,
+     "circuit_name": "B_t5_dense_0045",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0045.qasm",
+     "qasm3_sha256": "157f4204cca426fe0905af6756cf5eae0f162054f777b6bf3791b2e46e841150"
+    },
+    {
+     "index": 46,
+     "circuit_name": "B_t5_dense_0046",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0046.qasm",
+     "qasm3_sha256": "f3a6a9d3c53f80e633167a6232ef17753ad925be77101d959417c1dd1f96baee"
+    },
+    {
+     "index": 47,
+     "circuit_name": "B_t5_dense_0047",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0047.qasm",
+     "qasm3_sha256": "535aee1a87bee4dd73d5ee9cd2c85d1f1819cf4b333175b54608dde23b755f4b"
+    },
+    {
+     "index": 48,
+     "circuit_name": "B_t5_dense_0048",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0048.qasm",
+     "qasm3_sha256": "7c8f7a86bf8b5c23d155eda54027cde36abfa250451b88dc2a75b1234800995d"
+    },
+    {
+     "index": 49,
+     "circuit_name": "B_t5_dense_0049",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0049.qasm",
+     "qasm3_sha256": "82a488102b4aa13ab776c0c2d8eeaceed6cf2fe4d09ea69ee88d1b8106417e0f"
+    },
+    {
+     "index": 50,
+     "circuit_name": "B_t5_dense_0050",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0050.qasm",
+     "qasm3_sha256": "aa1f5827c954056542cc765c6eca39e3020111e54337710d631955abeb4f66f4"
+    },
+    {
+     "index": 51,
+     "circuit_name": "B_t5_dense_0051",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0051.qasm",
+     "qasm3_sha256": "d36c4d1fe09ae33b33dc0e93f945cad98f2d68eb1e12f256eed448b2eb37de75"
+    },
+    {
+     "index": 52,
+     "circuit_name": "B_t5_dense_0052",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0052.qasm",
+     "qasm3_sha256": "f980ec17aecb7eacbc67a8bc5c23d56d99d3cff329bde1dbb540d4848bb977da"
+    },
+    {
+     "index": 53,
+     "circuit_name": "B_t5_dense_0053",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0053.qasm",
+     "qasm3_sha256": "ea5e21ca5c7dff320dfbb5d0411a78a8e07923bb4ef10a915ec0529e1e4eb09e"
+    },
+    {
+     "index": 54,
+     "circuit_name": "B_t5_dense_0054",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0054.qasm",
+     "qasm3_sha256": "f15f4bef14816e89113f8f50cffbab4ae7639328847b64c736ad86b2b58f17ef"
+    },
+    {
+     "index": 55,
+     "circuit_name": "B_t5_dense_0055",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0055.qasm",
+     "qasm3_sha256": "f691648365604fa956bc93e6e3df2575dfe82c36d0738bf89f631130292c730a"
+    },
+    {
+     "index": 56,
+     "circuit_name": "B_t5_dense_0056",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0056.qasm",
+     "qasm3_sha256": "d1e7dd5c25f7d4b38b39a842933ac9c97b0aaac81c4b451740ecc9880325ece5"
+    },
+    {
+     "index": 57,
+     "circuit_name": "B_t5_dense_0057",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0057.qasm",
+     "qasm3_sha256": "b0278da8ab876c71b346c38e3fdd7d19e550ebb8adbc06c4285d3cb33f7fb85f"
+    },
+    {
+     "index": 58,
+     "circuit_name": "B_t5_dense_0058",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0058.qasm",
+     "qasm3_sha256": "401d14a907ece922ffcd5245fd4854e2916d4cf866a0d8ba1a68462a931a795b"
+    },
+    {
+     "index": 59,
+     "circuit_name": "B_t5_dense_0059",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0059.qasm",
+     "qasm3_sha256": "f78567332e09b7f186df23573a7aa9e9f1fe039abef3696733675e0cd9892924"
+    },
+    {
+     "index": 60,
+     "circuit_name": "B_t5_dense_0060",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0060.qasm",
+     "qasm3_sha256": "623991b028abd9c83b3187770bbfc666bfd3addfb962b78711d7c1ea16e89bbc"
+    },
+    {
+     "index": 61,
+     "circuit_name": "B_t5_dense_0061",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0061.qasm",
+     "qasm3_sha256": "ca2ea68aceb3ad857f8afefe356d98ad42c913d7958942a5cd37ce5a6438ef48"
+    },
+    {
+     "index": 62,
+     "circuit_name": "B_t5_dense_0062",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0062.qasm",
+     "qasm3_sha256": "ab0cad6c7b4caccc92532645ea16d387620bd9b5e1b0dd30c774e2e7e178716f"
+    },
+    {
+     "index": 63,
+     "circuit_name": "B_t5_dense_0063",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 0,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0063.qasm",
+     "qasm3_sha256": "7da675a8f3bf3a3858dc86ed9c22329a3b96d1b271ebdb3be3d786a0f8147d18"
+    },
+    {
+     "index": 64,
+     "circuit_name": "B_t5_dense_0064",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 4,
+     "count_ops": {
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0064.qasm",
+     "qasm3_sha256": "5c7199cef4442b5a08d9c8fb9aef96123c302914c144eda806a78af9af19bfb3"
+    },
+    {
+     "index": 65,
+     "circuit_name": "B_t5_dense_0065",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 4,
+     "count_ops": {
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0065.qasm",
+     "qasm3_sha256": "5c7199cef4442b5a08d9c8fb9aef96123c302914c144eda806a78af9af19bfb3"
+    },
+    {
+     "index": 66,
+     "circuit_name": "B_t5_dense_0066",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "h": 4,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0066.qasm",
+     "qasm3_sha256": "851377cafe787d1bb504aea16dc8dccf9e10e1044bd50b7c9f7428977924a002"
+    },
+    {
+     "index": 67,
+     "circuit_name": "B_t5_dense_0067",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "h": 4,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0067.qasm",
+     "qasm3_sha256": "851377cafe787d1bb504aea16dc8dccf9e10e1044bd50b7c9f7428977924a002"
+    },
+    {
+     "index": 68,
+     "circuit_name": "B_t5_dense_0068",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0068.qasm",
+     "qasm3_sha256": "f151d3568c79334385379a465145afaf2ec53d29ee2b7b2e838ab2a2ea0a84e2"
+    },
+    {
+     "index": 69,
+     "circuit_name": "B_t5_dense_0069",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0069.qasm",
+     "qasm3_sha256": "9806fe8b966ba7adc1aeb6b497a0ec38ad992bd4a99a57ac9b895afb71003183"
+    },
+    {
+     "index": 70,
+     "circuit_name": "B_t5_dense_0070",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0070.qasm",
+     "qasm3_sha256": "477ee3fe2bf1c1669c58bfc60c08c7e626a795ac50d62bbedcf6c3469ca752a4"
+    },
+    {
+     "index": 71,
+     "circuit_name": "B_t5_dense_0071",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0071.qasm",
+     "qasm3_sha256": "d9b66e773dfe14a16316a4ea7d10212a63fff4eb94fc650f6b8c4d4bdf497b37"
+    },
+    {
+     "index": 72,
+     "circuit_name": "B_t5_dense_0072",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0072.qasm",
+     "qasm3_sha256": "1eebed7ed13da83eedb33ffb5a0309217d91fe4ef7090b7888d6e00ae1501ffa"
+    },
+    {
+     "index": 73,
+     "circuit_name": "B_t5_dense_0073",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0073.qasm",
+     "qasm3_sha256": "1d9ab8cad1bb27c3840ed08eb45f250f95eb272850cb9d169e979cbe8c766747"
+    },
+    {
+     "index": 74,
+     "circuit_name": "B_t5_dense_0074",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0074.qasm",
+     "qasm3_sha256": "fe62c6163ebb337074142ee93d5450261ccb7b6d2d45c6722ce0bc1795811808"
+    },
+    {
+     "index": 75,
+     "circuit_name": "B_t5_dense_0075",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0075.qasm",
+     "qasm3_sha256": "5f8034e1cc6b3b50d93d4b3ea7c5f4630295182ff00546ed681a23c4817a4da4"
+    },
+    {
+     "index": 76,
+     "circuit_name": "B_t5_dense_0076",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0076.qasm",
+     "qasm3_sha256": "b15e441f2c79a385ad028acf7e76e78d60174695a9129228ce5ef42c296c980b"
+    },
+    {
+     "index": 77,
+     "circuit_name": "B_t5_dense_0077",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0077.qasm",
+     "qasm3_sha256": "25182a45b75af7d2c38cbe18a34a3efb171647b824df3d0039f328185a9def73"
+    },
+    {
+     "index": 78,
+     "circuit_name": "B_t5_dense_0078",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0078.qasm",
+     "qasm3_sha256": "86d7f75e126c481880ac888f21053b8c59277f8da03c40502832174083c1f32a"
+    },
+    {
+     "index": 79,
+     "circuit_name": "B_t5_dense_0079",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0079.qasm",
+     "qasm3_sha256": "43d17886bd603e7b26afd625c7323dd9b63209af225d66c561d95f8015f6cbc2"
+    },
+    {
+     "index": 80,
+     "circuit_name": "B_t5_dense_0080",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0080.qasm",
+     "qasm3_sha256": "bcd42971e3762d453cd36635f78d607e5045c27b43129f5938f0085da1a82bf9"
+    },
+    {
+     "index": 81,
+     "circuit_name": "B_t5_dense_0081",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0081.qasm",
+     "qasm3_sha256": "3938b43a7fe5f1fb250beddff36607aa9e6fa36107a6ce67ce66d3ba96d836ae"
+    },
+    {
+     "index": 82,
+     "circuit_name": "B_t5_dense_0082",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0082.qasm",
+     "qasm3_sha256": "e6724eb960b48702ca2dc1a82c1e4f7da672797e2324add088c5ae324fdca5f1"
+    },
+    {
+     "index": 83,
+     "circuit_name": "B_t5_dense_0083",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0083.qasm",
+     "qasm3_sha256": "da4497828929368c1e5e48de0718a272ced5568da3044bcdd52b6f4900182253"
+    },
+    {
+     "index": 84,
+     "circuit_name": "B_t5_dense_0084",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0084.qasm",
+     "qasm3_sha256": "46a7ccaf60079cd5499e24819ff1f7143e543400b39629bfaa58a9acfe8d651b"
+    },
+    {
+     "index": 85,
+     "circuit_name": "B_t5_dense_0085",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0085.qasm",
+     "qasm3_sha256": "2cea3c8240b27181f68f05b4d9ee3995ed7724925f64cace4dd8a7d0e9c1b27c"
+    },
+    {
+     "index": 86,
+     "circuit_name": "B_t5_dense_0086",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0086.qasm",
+     "qasm3_sha256": "1063029d82858b0dc1fcfe7951b717c2fb6584844c0fa78dcaf4c5ad772416f2"
+    },
+    {
+     "index": 87,
+     "circuit_name": "B_t5_dense_0087",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0087.qasm",
+     "qasm3_sha256": "759f9a881a41d7dee5fa110505a969daba327831481a24f6898e3f7dbe066e58"
+    },
+    {
+     "index": 88,
+     "circuit_name": "B_t5_dense_0088",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0088.qasm",
+     "qasm3_sha256": "fd5d951dbc605d29308c5a09d1e699a1e29b32e3ceffe19f0bfaabbb2b935366"
+    },
+    {
+     "index": 89,
+     "circuit_name": "B_t5_dense_0089",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0089.qasm",
+     "qasm3_sha256": "ed5be8d758f1a3f30cc7cd3966bdca205f4424f0bc8c6d4e8c5907b290fb8de6"
+    },
+    {
+     "index": 90,
+     "circuit_name": "B_t5_dense_0090",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0090.qasm",
+     "qasm3_sha256": "55cfb08ef2d9c045cb6f84176c1cd64f7119a673f96aebca077d381ecf109247"
+    },
+    {
+     "index": 91,
+     "circuit_name": "B_t5_dense_0091",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0091.qasm",
+     "qasm3_sha256": "ebbed475df6d82042b2f65772163a3f586f703c99c59b123a1e72812ff4b9601"
+    },
+    {
+     "index": 92,
+     "circuit_name": "B_t5_dense_0092",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 5,
+     "count_ops": {
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0092.qasm",
+     "qasm3_sha256": "476662dfaff2bb43bc3a888ce93d700ab095d027e23628142935d8ee0e3cfd1f"
+    },
+    {
+     "index": 93,
+     "circuit_name": "B_t5_dense_0093",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 12,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "measure": 3,
+      "cx": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0093.qasm",
+     "qasm3_sha256": "4568b07a4dd1142d14401464d40f53f28f98a4a6ecb4a47a1ca31ffdba984f3d"
+    },
+    {
+     "index": 94,
+     "circuit_name": "B_t5_dense_0094",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 6,
+     "count_ops": {
+      "h": 4,
+      "delay": 3,
+      "measure": 3,
+      "cx": 2,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0094.qasm",
+     "qasm3_sha256": "fe49ee954f433e07449c6fadcfb6d2ecb2d1b8d748de419f9794fe45f2a4dce6"
+    },
+    {
+     "index": 95,
+     "circuit_name": "B_t5_dense_0095",
+     "num_qubits": 3,
+     "num_clbits": 3,
+     "depth": 13,
+     "count_ops": {
+      "delay": 12,
+      "barrier": 10,
+      "x": 6,
+      "y": 6,
+      "h": 4,
+      "measure": 3,
+      "cx": 2
+     },
+     "metadata": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ],
+      "intended_layout": [
+       127,
+       137,
+       147
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 3,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       127,
+       137,
+       147
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0095.qasm",
+     "qasm3_sha256": "3af944201c28031820fbb7b3e0acd6616df9cf26c6585f2731874321e935a1c8"
+    },
+    {
+     "index": 96,
+     "circuit_name": "B_t5_dense_0096",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 5,
+     "count_ops": {
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0096.qasm",
+     "qasm3_sha256": "a73945f719db017097bb51df55ae496e2e7800e80c95bdd7197f3cede325a39d"
+    },
+    {
+     "index": 97,
+     "circuit_name": "B_t5_dense_0097",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 5,
+     "count_ops": {
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0097.qasm",
+     "qasm3_sha256": "a73945f719db017097bb51df55ae496e2e7800e80c95bdd7197f3cede325a39d"
+    },
+    {
+     "index": 98,
+     "circuit_name": "B_t5_dense_0098",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "h": 5,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0098.qasm",
+     "qasm3_sha256": "538d987d3673ebb6ed7cd46e56d2f9043f7a814bb3ccca3c4a60c035a12efeca"
+    },
+    {
+     "index": 99,
+     "circuit_name": "B_t5_dense_0099",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "h": 5,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 0,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0099.qasm",
+     "qasm3_sha256": "538d987d3673ebb6ed7cd46e56d2f9043f7a814bb3ccca3c4a60c035a12efeca"
+    },
+    {
+     "index": 100,
+     "circuit_name": "B_t5_dense_0100",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0100.qasm",
+     "qasm3_sha256": "8159b67da289cac1034c4215ae34163c733fce4928b2e73f1f8c4146e4b1eed0"
+    },
+    {
+     "index": 101,
+     "circuit_name": "B_t5_dense_0101",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0101.qasm",
+     "qasm3_sha256": "c42b64c10beb5b82b75d070bd5f906a14104880be4dba74defe458c832c0c687"
+    },
+    {
+     "index": 102,
+     "circuit_name": "B_t5_dense_0102",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0102.qasm",
+     "qasm3_sha256": "bc97824d09322d4684700da73446828117200c255b3779b2b6a0b21c2246881c"
+    },
+    {
+     "index": 103,
+     "circuit_name": "B_t5_dense_0103",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 2,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0103.qasm",
+     "qasm3_sha256": "2cd50cedc29313bded9530b773d804fd2f13951895edcfe95331fbf2e3dacad0"
+    },
+    {
+     "index": 104,
+     "circuit_name": "B_t5_dense_0104",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0104.qasm",
+     "qasm3_sha256": "e79e92f994fa82d0be8e31cac21cc01cf5d2059c751e32cb54a6075ba0352fd0"
+    },
+    {
+     "index": 105,
+     "circuit_name": "B_t5_dense_0105",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0105.qasm",
+     "qasm3_sha256": "62ad600114f9792192f9ee535a9e3ae961862d465d7f2c7fe0d8943098760c50"
+    },
+    {
+     "index": 106,
+     "circuit_name": "B_t5_dense_0106",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0106.qasm",
+     "qasm3_sha256": "b66dba236074cf4018fc6d905777609d6b399c5b22c8e2fa39c6be2e049e4db7"
+    },
+    {
+     "index": 107,
+     "circuit_name": "B_t5_dense_0107",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 4,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0107.qasm",
+     "qasm3_sha256": "f480184c9e81694450ce125d52808aa768f6286bc8618e25a4e07a5ab0d5c4a1"
+    },
+    {
+     "index": 108,
+     "circuit_name": "B_t5_dense_0108",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0108.qasm",
+     "qasm3_sha256": "7fc8b0c0470b12d3f3803939056f17d6b005eeb9d9a578e76ad2c2b1526cf326"
+    },
+    {
+     "index": 109,
+     "circuit_name": "B_t5_dense_0109",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0109.qasm",
+     "qasm3_sha256": "157f4204cca426fe0905af6756cf5eae0f162054f777b6bf3791b2e46e841150"
+    },
+    {
+     "index": 110,
+     "circuit_name": "B_t5_dense_0110",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0110.qasm",
+     "qasm3_sha256": "f3a6a9d3c53f80e633167a6232ef17753ad925be77101d959417c1dd1f96baee"
+    },
+    {
+     "index": 111,
+     "circuit_name": "B_t5_dense_0111",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 6,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0111.qasm",
+     "qasm3_sha256": "535aee1a87bee4dd73d5ee9cd2c85d1f1819cf4b333175b54608dde23b755f4b"
+    },
+    {
+     "index": 112,
+     "circuit_name": "B_t5_dense_0112",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0112.qasm",
+     "qasm3_sha256": "7c8f7a86bf8b5c23d155eda54027cde36abfa250451b88dc2a75b1234800995d"
+    },
+    {
+     "index": 113,
+     "circuit_name": "B_t5_dense_0113",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0113.qasm",
+     "qasm3_sha256": "82a488102b4aa13ab776c0c2d8eeaceed6cf2fe4d09ea69ee88d1b8106417e0f"
+    },
+    {
+     "index": 114,
+     "circuit_name": "B_t5_dense_0114",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0114.qasm",
+     "qasm3_sha256": "aa1f5827c954056542cc765c6eca39e3020111e54337710d631955abeb4f66f4"
+    },
+    {
+     "index": 115,
+     "circuit_name": "B_t5_dense_0115",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 8,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0115.qasm",
+     "qasm3_sha256": "d36c4d1fe09ae33b33dc0e93f945cad98f2d68eb1e12f256eed448b2eb37de75"
+    },
+    {
+     "index": 116,
+     "circuit_name": "B_t5_dense_0116",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0116.qasm",
+     "qasm3_sha256": "f980ec17aecb7eacbc67a8bc5c23d56d99d3cff329bde1dbb540d4848bb977da"
+    },
+    {
+     "index": 117,
+     "circuit_name": "B_t5_dense_0117",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0117.qasm",
+     "qasm3_sha256": "ea5e21ca5c7dff320dfbb5d0411a78a8e07923bb4ef10a915ec0529e1e4eb09e"
+    },
+    {
+     "index": 118,
+     "circuit_name": "B_t5_dense_0118",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0118.qasm",
+     "qasm3_sha256": "f15f4bef14816e89113f8f50cffbab4ae7639328847b64c736ad86b2b58f17ef"
+    },
+    {
+     "index": 119,
+     "circuit_name": "B_t5_dense_0119",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 10,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0119.qasm",
+     "qasm3_sha256": "f691648365604fa956bc93e6e3df2575dfe82c36d0738bf89f631130292c730a"
+    },
+    {
+     "index": 120,
+     "circuit_name": "B_t5_dense_0120",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0120.qasm",
+     "qasm3_sha256": "d1e7dd5c25f7d4b38b39a842933ac9c97b0aaac81c4b451740ecc9880325ece5"
+    },
+    {
+     "index": 121,
+     "circuit_name": "B_t5_dense_0121",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0121.qasm",
+     "qasm3_sha256": "b0278da8ab876c71b346c38e3fdd7d19e550ebb8adbc06c4285d3cb33f7fb85f"
+    },
+    {
+     "index": 122,
+     "circuit_name": "B_t5_dense_0122",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0122.qasm",
+     "qasm3_sha256": "401d14a907ece922ffcd5245fd4854e2916d4cf866a0d8ba1a68462a931a795b"
+    },
+    {
+     "index": 123,
+     "circuit_name": "B_t5_dense_0123",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 14,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0123.qasm",
+     "qasm3_sha256": "f78567332e09b7f186df23573a7aa9e9f1fe039abef3696733675e0cd9892924"
+    },
+    {
+     "index": 124,
+     "circuit_name": "B_t5_dense_0124",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 6,
+     "count_ops": {
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0124.qasm",
+     "qasm3_sha256": "623991b028abd9c83b3187770bbfc666bfd3addfb962b78711d7c1ea16e89bbc"
+    },
+    {
+     "index": 125,
+     "circuit_name": "B_t5_dense_0125",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 13,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "measure": 4,
+      "cx": 3,
+      "h": 1
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "Z",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0125.qasm",
+     "qasm3_sha256": "ca2ea68aceb3ad857f8afefe356d98ad42c913d7958942a5cd37ce5a6438ef48"
+    },
+    {
+     "index": 126,
+     "circuit_name": "B_t5_dense_0126",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 7,
+     "count_ops": {
+      "h": 5,
+      "delay": 4,
+      "measure": 4,
+      "cx": 3,
+      "barrier": 2
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": false,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0126.qasm",
+     "qasm3_sha256": "ab0cad6c7b4caccc92532645ea16d387620bd9b5e1b0dd30c774e2e7e178716f"
+    },
+    {
+     "index": 127,
+     "circuit_name": "B_t5_dense_0127",
+     "num_qubits": 4,
+     "num_clbits": 4,
+     "depth": 14,
+     "count_ops": {
+      "delay": 16,
+      "barrier": 10,
+      "x": 8,
+      "y": 8,
+      "h": 5,
+      "measure": 4,
+      "cx": 3
+     },
+     "metadata": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "intended_layout": [
+       21,
+       22,
+       23,
+       16
+      ],
+      "job_id": "FC1_batchB"
+     },
+     "spec": {
+      "N": 4,
+      "delay_us": 20,
+      "basis": "X",
+      "dd": true,
+      "rep": 1,
+      "layout": [
+       21,
+       22,
+       23,
+       16
+      ]
+     },
+     "qasm3_file": "logical_qasm3/logical_0127.qasm",
+     "qasm3_sha256": "7da675a8f3bf3a3858dc86ed9c22329a3b96d1b271ebdb3be3d786a0f8147d18"
+    }
+   ]
+  },
+  "transpiled": null
+ }
+}

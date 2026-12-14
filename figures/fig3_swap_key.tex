@@ -1,0 +1,110 @@
+% =====================================================================
+% Figure 3: swapped-pair estimates (a) and BBM92 disagreement by basis pair (b)
+% Native pgfplots/TikZ. Numbers come from fig3_values.tex, written by code/build_fig3.py
+% from the September result files. reproduce_all.py compiles this file in output/latex/fig3/.
+% =====================================================================
+\documentclass[tikz,border=2pt,10pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns}
+
+\definecolor{blueA}{RGB}{37, 125, 224}      % blue accent
+\definecolor{orangeA}{RGB}{244, 114, 48}    % orange accent
+\definecolor{aquaA}{RGB}{0, 184, 148}       % aqua accent
+\definecolor{inkK}{RGB}{51, 51, 51}         % near-black ink
+
+\input{fig3_values.tex}
+
+% label heights: linear offsets for panel (a), multiplicative for the log axis of panel (b)
+\pgfmathsetmacro{\yThree}{\vThreeMean+\vThreeSd+0.06}
+\pgfmathsetmacro{\yTomo}{\vTomoMean+\vTomoSd+0.06}
+\pgfmathsetmacro{\yConc}{\vConcMean+\vConcSd+0.06}
+\pgfmathsetmacro{\yZZ}{(\vZZMean+\vZZSd)*1.45}
+\pgfmathsetmacro{\yZX}{(\vZXMean+\vZXSd)*1.25}
+\pgfmathsetmacro{\yXZ}{(\vXZMean+\vXZSd)*1.25}
+\pgfmathsetmacro{\yXX}{(\vXXMean+\vXXSd)*1.45}
+
+% bar base: 0 on the linear panel, the axis floor on the log panel (set before each panel)
+\newcommand{\dbase}{0}
+
+% one bar: #1 x position, #2 value, #3 sd, #4 colour, #5 1 = hatched (mismatched),
+% #6 label height, #7 two-line label
+\newcommand{\dbar}[7]{%
+  \pgfmathsetmacro{\lo}{#2-#3}\pgfmathsetmacro{\hi}{#2+#3}%
+  \ifnum#5=1
+    \fill[white] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
+    \fill[pattern=north east lines, pattern color=#4] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
+  \else
+    \fill[#4] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
+  \fi
+  \draw[#4, line width=0.6pt] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
+  \draw[inkK, line width=0.6pt] (axis cs:#1,\lo) -- (axis cs:#1,\hi);
+  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,\lo) -- (axis cs:#1+0.07,\lo);
+  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,\hi) -- (axis cs:#1+0.07,\hi);
+  \node[font=\scriptsize, align=center, anchor=south, inner sep=0pt] at (axis cs:#1,#6) {#7};
+}
+
+\pgfplotsset{panelstyle/.style={
+  width=8.0cm, height=5.2cm, clip=false,
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  ymajorgrids=true, xmajorgrids=false,
+  grid style={draw=black!12, line width=0.3pt},
+  axis lines=left, axis line style={line width=0.5pt, inkK},
+  tick style={inkK, line width=0.4pt},
+  legend style={draw=none, fill=none, font=\scriptsize, legend cell align=left,
+                at={(0.5,-0.30)}, anchor=north, legend columns=1}}}
+
+\begin{document}
+\begin{tikzpicture}
+
+% ------------------------------------------------------------- panel (a)
+\begin{axis}[panelstyle, at={(0cm,0cm)}, anchor=south west,
+  xmin=0.4, xmax=3.6, ymin=0, ymax=1.12,
+  xtick={1,2,3}, xticklabels={{Three\\correlators},{Full\\tomography},{Concurrence}},
+  ytick={0,0.2,0.4,0.6,0.8,1.0}, yticklabels={0,0.2,0.4,0.6,0.8,1.0},
+  xlabel={Estimate}, ylabel={Fidelity or concurrence (dimensionless)},
+  x tick label style={font=\scriptsize, align=center},
+]
+\renewcommand{\dbase}{0}
+\node[anchor=west, font=\footnotesize\bfseries] at (axis description cs:0.0,1.10) {(a)\quad Swapped-pair estimates};
+\dbar{1}{\vThreeMean}{\vThreeSd}{blueA}{0}{\yThree}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vThreeMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vThreeSd}}
+\dbar{2}{\vTomoMean}{\vTomoSd}{orangeA}{0}{\yTomo}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vTomoMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vTomoSd}}
+\dbar{3}{\vConcMean}{\vConcSd}{aquaA}{0}{\yConc}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vConcMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vConcSd}}
+\addplot[inkK, densely dashed, line width=0.9pt] coordinates {(0.4,0.5) (3.6,0.5)};
+\addlegendentry{Entanglement threshold, $F = 1/2$}
+\end{axis}
+
+% ------------------------------------------------------------- panel (b)
+\begin{axis}[panelstyle, at={(10.3cm,0cm)}, anchor=south west,
+  xmin=0.4, xmax=4.6, ymode=log, ymin=0.005, ymax=1.6,
+  xtick={1,2,3,4}, xticklabels={ZZ, ZX, XZ, XX},
+  ytick={0.01,0.1,1}, yticklabels={0.01,0.1,1},
+  minor y tick num=9, yminorgrids=true, minor grid style={draw=black!6, line width=0.2pt},
+  xlabel={Basis pair (first, second qubit)}, ylabel={Disagreement rate $Q$ (log scale)},
+]
+\renewcommand{\dbase}{0.005}
+\node[anchor=west, font=\footnotesize\bfseries] at (axis description cs:0.0,1.10) {(b)\quad BBM92 disagreement by basis pair};
+\dbar{1}{\vZZMean}{\vZZSd}{blueA}{0}{\yZZ}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=4]{\vZZMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=4]{\vZZSd}}
+\dbar{2}{\vZXMean}{\vZXSd}{blueA}{1}{\yZX}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vZXMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vZXSd}}
+\dbar{3}{\vXZMean}{\vXZSd}{blueA}{1}{\yXZ}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vXZMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\vXZSd}}
+\dbar{4}{\vXXMean}{\vXXSd}{blueA}{0}{\yXX}%
+  {\pgfmathprintnumber[fixed,fixed zerofill,precision=4]{\vXXMean}\\$\pm$\pgfmathprintnumber[fixed,fixed zerofill,precision=4]{\vXXSd}}
+\addlegendimage{area legend, fill=blueA, draw=blueA}
+\addlegendentry{Matched bases}
+\addlegendimage{area legend, pattern=north east lines, pattern color=blueA, draw=blueA, fill=white}
+\addlegendentry{Mismatched bases}
+\addplot[inkK, densely dashed, line width=0.9pt] coordinates {(0.4,0.11) (4.6,0.11)};
+\addlegendentry{11 \% threshold}
+\end{axis}
+
+\end{tikzpicture}
+\end{document}
