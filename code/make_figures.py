@@ -6,7 +6,7 @@ Writes into figures/:
   fig2.pdf  teleportation per state; GHZ fidelity vs N
   fig4.pdf  deferred vs feed-forward; chained teleportation; gate versus idle test
   fig5.pdf  q127 Ramsey / Hahn echo; Bell |rho_00,11| and its phase, bare vs XY4
-  fig6.pdf  key fraction vs storage delay (N = 3, 4), asymptotic and finite key
+  fig6.pdf  key fraction vs storage delay (N = 3, 4), first campaign and third-campaign dense delays
 Low-resolution previews go to output/previews/ and every plotted number to output/figure_numbers_R2.json.
 
 All job files are read from data/second_campaign and the first-campaign files from data/first_campaign
@@ -339,7 +339,14 @@ nf["note"] = ("key_fraction from reanalysis/C5_windows_final.py (C4 bound, fixed
               "per delay in delays_us; crossing bars drawn at y = 0 with small vertical offsets "
               "bar_y_offset for legibility")
 NUM["fig6_window"] = nf
-save(fig, "fig6", "window")
+# First-campaign-only version, kept as a preview. Figure 6 of the article adds the third-campaign
+# dense delays and is drawn by code/third_campaign/r14_fig6_R3.py.
+fig.savefig(os.path.join(PREV, "fig6_first_campaign_only.pdf"))
+plt.close(fig)
+import shutil, subprocess
+subprocess.run([sys.executable, "-I", os.path.join(paths.CODE, "third_campaign", "r14_fig6_R3.py")], check=True)
+shutil.copy2(os.path.join(paths.out("third_campaign"), "fig6_R3.pdf"), os.path.join(FIGS, "fig6.pdf"))
+print("wrote fig6.pdf (first and third campaign)")
 
 # ================================================================== Fig 4: deferred vs feed-forward (fig4.pdf)
 fig, (a, b, c) = plt.subplots(1, 3, figsize=(W2, 2.55), gridspec_kw={"wspace": 0.38,

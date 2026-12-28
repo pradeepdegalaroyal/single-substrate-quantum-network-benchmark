@@ -28,3 +28,5 @@ def out(*parts):
 
 
 OUT_REANA = out("reanalysis")
+
+THIRD = os.path.join(DATA, "third_campaign")
