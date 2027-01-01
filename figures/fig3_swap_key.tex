@@ -30,10 +30,11 @@
 % bar base: 0 on the linear panel, the axis floor on the log panel (set before each panel)
 \newcommand{\dbase}{0}
 
+% error bars use #2 and #3 directly: pgfplots draws at the end of the axis, so macros set
+% inside \dbar would hold the last bar's values for every bar.
 % one bar: #1 x position, #2 value, #3 sd, #4 colour, #5 1 = hatched (mismatched),
 % #6 label height, #7 two-line label
 \newcommand{\dbar}[7]{%
-  \pgfmathsetmacro{\lo}{#2-#3}\pgfmathsetmacro{\hi}{#2+#3}%
   \ifnum#5=1
     \fill[white] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
     \fill[pattern=north east lines, pattern color=#4] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
@@ -41,9 +42,9 @@
     \fill[#4] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
   \fi
   \draw[#4, line width=0.6pt] (axis cs:#1-0.27,\dbase) rectangle (axis cs:#1+0.27,#2);
-  \draw[inkK, line width=0.6pt] (axis cs:#1,\lo) -- (axis cs:#1,\hi);
-  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,\lo) -- (axis cs:#1+0.07,\lo);
-  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,\hi) -- (axis cs:#1+0.07,\hi);
+  \draw[inkK, line width=0.6pt] (axis cs:#1,{#2-#3}) -- (axis cs:#1,{#2+#3});
+  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,{#2-#3}) -- (axis cs:#1+0.07,{#2-#3});
+  \draw[inkK, line width=0.6pt] (axis cs:#1-0.07,{#2+#3}) -- (axis cs:#1+0.07,{#2+#3});
   \node[font=\scriptsize, align=center, anchor=south, inner sep=0pt] at (axis cs:#1,#6) {#7};
 }
 

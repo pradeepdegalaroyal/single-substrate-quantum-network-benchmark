@@ -349,8 +349,8 @@ shutil.copy2(os.path.join(paths.out("third_campaign"), "fig6_R3.pdf"), os.path.j
 print("wrote fig6.pdf (first and third campaign)")
 
 # ================================================================== Fig 4: deferred vs feed-forward (fig4.pdf)
-fig, (a, b, c) = plt.subplots(1, 3, figsize=(W2, 2.55), gridspec_kw={"wspace": 0.38,
-                                                                      "width_ratios": [0.85, 1.25, 1.1]})
+fig, (a, b, c) = plt.subplots(1, 3, figsize=(W2, 2.55), gridspec_kw={"wspace": 0.42,
+                                                                      "width_ratios": [0.95, 1.2, 1.05]})
 nf = {"a": {}, "b": [], "c": {}}
 # (a)
 grp = [("Teleportation\nsix-state mean", "F_def", "F_ff", lambda j, arm: j["F_" + arm]),
@@ -371,8 +371,8 @@ a.set_xlim(-0.5, 1.5)
 a.set_ylim(0.74, 1.0)
 a.set_ylabel("Fidelity")
 a.legend(loc="upper right", handletextpad=0.2, fontsize=6.3)
-a.text(0.03, 0.03, "Small open markers: single runs\nLarge: mean $\\pm$ sd", transform=a.transAxes, ha="left",
-       fontsize=6.0, color=K)
+a.text(-0.34, -0.30, "Small open markers: single runs\nLarge markers: mean $\\pm$ sd", transform=a.transAxes,
+       ha="left", va="top", fontsize=6.3, color=K, linespacing=1.5)
 plabel(a, "(a)  Deferred vs feed-forward")
 
 # (b) composability X3
@@ -396,15 +396,16 @@ b.set_xticklabels([cc[0] for cc in cols])
 b.set_xlim(-0.6, len(cols) - 0.4)
 b.set_ylim(0.55, 0.95)
 b.set_ylabel("Six-state teleportation fidelity")
-b.text(2, 0.575, "chain test", ha="center", va="bottom", fontsize=6.8, color=K, style="italic")
-b.text(5, 0.575, "chain test with\nphase estimate", ha="center", va="bottom", fontsize=6.8, color=K, style="italic")
+b.text(1.0, 0.575, "chain test", ha="center", va="bottom", fontsize=6.8, color=K, style="italic")
+b.text((len(LINK["jobs"]) - 0.5 + len(cols) - 0.4) / 2, 0.575, "chain test with\nphase estimate", ha="center",
+       va="bottom", fontsize=6.8, color=K, style="italic")
 b.set_xlabel("Run")
 hb = [Line2D([], [], color=K, lw=1.2, label="Predicted from swap tomography"),
       Patch(color="#d9d9d9", lw=0, label=r"$\pm$0.01 tolerance band"),
       Line2D([], [], ls="none", marker="o", color=BLUE, mec="white", ms=5, label="Measured"),
       Line2D([], [], ls="none", marker="D", color=ORANGE, mfc="white", mec=ORANGE, mew=1.0, ms=4.2,
              label="Phase corrected (runs 4 to 6)")]
-b.legend(handles=hb, loc="upper center", bbox_to_anchor=(0.5, -0.27), ncol=2, handletextpad=0.4,
+b.legend(handles=hb, loc="upper center", bbox_to_anchor=(0.62, -0.27), ncol=2, handletextpad=0.4,
          columnspacing=0.8, fontsize=6.3)
 plabel(b, "(b)  Chained teleportation")
 
@@ -423,7 +424,7 @@ for arm, lab, c_, mk, ls, dx, ks in (("gates", "Added gates", ORANGE, "s", "--",
     nf["c"][arm] = {"added_time_us": T, "k": [0] + list(ks), "F_max": st}
 nf["c"]["eps_ctx"] = GHZ["eps_ctx"]
 nf["c"]["gamma_per_us"] = {arm: ms([j["gamma_%s_per_us" % arm] for j in GHZ["jobs"]]) for arm in ("delay", "xy4")}
-c.set_xlim(-0.06, 1.16)
+c.set_xlim(-0.09, 1.18)
 c.set_ylim(0.76, 0.92)
 c.set_xlabel(r"Added time ($\mu$s)")
 c.set_ylabel(r"GHZ$_4$ fidelity $F_{max}$")

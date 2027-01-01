@@ -65,7 +65,7 @@ h = [Line2D([], [], color=c, ls="-", marker="o", mfc=c if f else "white", mec=c,
      for _, _, lab, c, f in ARMS]
 h += [Line2D([], [], color=K, ls=ls, marker=mk, mfc="white", mec=K, ms=3.4, label=lab) for _, lab, ls, mk in NSTY[::-1]]
 h += [Line2D([], [], color=K, ls="none", marker="x", ms=3.4, label="run 3, N = 4 repeat (n = 4096)"),
-      Line2D([], [], color=GREY, lw=0.9, alpha=0.55, label="first campaign (faded), 0 to 20 us")]
+      Line2D([], [], color=GREY, lw=0.9, alpha=0.55, label="first campaign (faded), 0 to 20 $\mu$s")]
 fig.legend(handles=h, loc="lower center", bbox_to_anchor=(0.5, 0.99), ncol=4, handletextpad=0.4,
            columnspacing=1.0)
 fig.savefig(os.path.join(paths.out("third_campaign"), "fig6_R3.pdf"), bbox_inches="tight")
