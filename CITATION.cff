@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "A Single-Substrate Benchmark for Quantum Network Primitives: replication archive"
+authors:
+  - family-names: Chenchupradeep
+    given-names: Degala
+    orcid: "https://orcid.org/0009-0003-6959-6295"
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP"
+repository-code: "https://github.com/pradeepdegalaroyal/single-substrate-quantum-network-benchmark"
+url: "https://github.com/pradeepdegalaroyal/single-substrate-quantum-network-benchmark"
+license: CC-BY-4.0
+date-released: "2027-01-01"

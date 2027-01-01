@@ -10,6 +10,7 @@ numbers of the article. It runs offline and needs no quantum computing account.
 
 ```
 README.md                  this file
+CITATION.cff               citation details (used by the GitHub "Cite this repository" button)
 reproduce_all.py           one command: analyses, figures, check table
 requirements.txt           package versions used to build and test the archive
 xy4_schedules.md           XY4 sequence, pulse durations and spacing
@@ -85,3 +86,19 @@ contacts a remote service.
 
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
 Applies to the data, figures and code.
+
+## Citation
+
+If you use this code or data, please cite:
+
+Degala Chenchupradeep, "A Single-Substrate Benchmark for Quantum Network Primitives: replication archive,"
+GitHub, 2027. https://github.com/pradeepdegalaroyal/single-substrate-quantum-network-benchmark
+
+```bibtex
+@software{chenchupradeep2027benchmark,
+  author = {Chenchupradeep, Degala},
+  title  = {A Single-Substrate Benchmark for Quantum Network Primitives: replication archive},
+  year   = {2027},
+  url    = {https://github.com/pradeepdegalaroyal/single-substrate-quantum-network-benchmark}
+}
+```
