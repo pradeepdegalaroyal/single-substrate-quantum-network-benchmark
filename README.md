@@ -58,9 +58,10 @@ and every check is OK. Set `AQT_OUT` to write `output/` elsewhere. Pass `--keep`
 
 The third-campaign analysis runs separately and writes into `output/third_campaign/`:
 
-```n python code/third_campaign/r14_analyze.py
- python code/third_campaign/r14_run3.py
- python code/third_campaign/r14_fig6_R3.py
+```bash
+python code/third_campaign/r14_analyze.py
+python code/third_campaign/r14_run3.py
+python code/third_campaign/r14_fig6_R3.py
 ```
 
 `r14_fig6_R3.py` needs `output/reanalysis/C5_windows_final_out.json`, so run `reproduce_all.py` first.

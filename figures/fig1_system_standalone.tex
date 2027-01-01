@@ -247,7 +247,7 @@
         {P8 CKA};
   \node[draw=metalDark!70, fill=white, rounded corners=2pt, inner sep=1.6pt,
         font=\tiny\bfseries\sffamily, text=darkText] at (2.00, 1.40)
-        {P6/P7 Memory (bare, XY-4 DD)};
+        {P6/P7 Memory (bare, XY4 DD)};
 \end{scope}
 
 
@@ -363,18 +363,18 @@
 
   \pic[scale=0.25] at (3.50, -0.08) {qbsStation};
   \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (3.85, 0.12) {Base station (QBS/CBS)};
-  \draw[swapIndigo, line width=1.3pt, dash pattern=on 2.5pt off 2pt] (3.30, -0.45) -- (4.00, -0.45);
-  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (4.10, -0.45) {Entanglement swapping};
+  \draw[swapIndigo, line width=1.3pt, dash pattern=on 2.5pt off 2pt] (3.60, -0.45) -- (4.10, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (4.20, -0.45) {Entanglement swapping};
 
   \pic[scale=0.60] at (7.15, 0.12) {queHandset};
   \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (7.40, 0.12) {Handset (QUE/CUE)};
-  \draw[rfAmber, line width=1.0pt, -{Stealth[length=3.5pt]}] (6.90, -0.45) -- (7.55, -0.45);
-  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (7.65, -0.45) {Classical RF channel};
+  \draw[rfAmber, line width=1.0pt, -{Stealth[length=3.5pt]}] (7.35, -0.45) -- (7.85, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (7.95, -0.45) {Classical RF channel};
 
   \pic[scale=0.40] at (10.65, 0.14) {coreCloud};
   \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (11.00, 0.12) {Quantum core};
-  \draw[chainAcyan, line width=2.4pt] (10.45, -0.45) -- (11.10, -0.45);
-  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (11.20, -0.45) {Coupler (native CZ)};
+  \draw[chainAcyan, line width=2.4pt] (10.85, -0.45) -- (11.20, -0.45);
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (11.28, -0.45) {Coupler (native CZ)};
 
   \node[circle, draw=chainAcyan, fill=chipDie, line width=1.0pt,
         minimum size=0.34cm, inner sep=0pt, font=\tiny\bfseries\sffamily, text=white]
@@ -384,8 +384,8 @@
         at (14.48, 0.12) {B};
   \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (14.78, 0.12) {QPU qubits (A/B)};
   \node[draw=chainBgreen!80!black, fill=chainBgreen!15, rounded corners=2pt, inner sep=1.6pt,
-        font=\tiny\bfseries\sffamily, text=darkText] at (14.25, -0.45) {P1--P9};
-  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (14.78, -0.45) {Primitives};
+        font=\tiny\bfseries\sffamily, text=darkText] at (14.40, -0.45) {P1--P9};
+  \node[font=\scriptsize\sffamily, text=darkText, anchor=west] at (14.90, -0.45) {Primitives};
 \end{scope}
 
 \end{tikzpicture}
